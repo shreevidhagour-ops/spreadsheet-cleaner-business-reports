@@ -399,5 +399,4 @@ These are proposals. **None of them is implemented yet.**
 
 ## License
 
-No licence has been chosen yet. Until a `LICENSE` file is added, all rights are reserved by the
-author.
+SmartSheet is released under the [MIT License](LICENSE).
