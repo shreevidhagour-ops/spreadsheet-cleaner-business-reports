@@ -1,0 +1,401 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Total_Amount,Payment_Method,City
+ORD-500318,2026-08-14,CUST-5034,Non-Stick Pan,Home & Kitchen,3,1299.0,3897.0,Credit Card,Lucknow
+ORD-500080,2026-03-30,CUST-5405,Almonds 500g,Groceries,6,549.0,32940.0,Net Banking,Jaipur
+ORD-500093,2026-01-30,,Skipping Rope,Sports,1,199.0,199.0,UPI,Chennai
+ORD-500239,2026-12-16,CUST-5586, Rain Jacket ,Clothing,5,2299.0,11495.0,UPI,Delhi
+ORD-500207,2026-02-17,CUST-5634  ,USB-C Charger,Electronics,1,1199.0,1199.0,Wallet,Kolkata
+ORD-500199,2026-07-31,CUST-6445,Running Shoes,Clothing,5,2999.0,14995.0,Debit Card,Hyderabad
+ORD-500326,2026-10-09,CUST-5072,Almonds 500g,Groceries,3,549.0,1647.0,UPI,Jaipur
+ORD-500096,2026-10-28,CUST-5863,Yoga Mat,Sports,7,899.0,6293.0,UPI,Pune
+ORD-500249,2026-08-22,CUST-5934,Table Lamp,Home & Kitchen,6,1099.0,6594.0,Debit Card,Pune
+ORD-500183,2026-12-13,CUST-6499,Wool Sweater,Clothing,3,1899.0,5697.0,UPI,
+ORD-500305,2025-02-30,CUST-5846,Almonds 500g,Groceries,2,549.0,1098.0,Credit Card,Kolkata
+ORD-500172,2026-02-13,CUST-6454,Dumbbell Pair 5kg,Sports,2,1799.0,,Cash,Jaipur
+ORD-500316,2026-08-12,CUST-6041,Basmati Rice 5kg,Groceries,7,649.0,4543.0,Credit Card,Bengaluru
+ORD-500169,2026-11-15,CUST-6625,Almonds 500g,Groceries,3,549.0,1647.0,Credit Card,Hyderabad
+ORD-500193,2026-08-24,CUST-5071,Rain Jacket,Clothing,1,2299.0,2299.0,Cash,Lucknow
+ORD-500313,2026-04-21,CUST-5324,Running Shoes,Clothing,2,2999.0,5998.0,Credit Card,Lucknow
+ORD-500160,2026-12-31,CUST-6143,Skipping Rope,Sports,3,199.0,597.0,UPI,Pune
+ORD-500086,2026-01-23,CUST-6539,Table Lamp,Home & Kitchen,5,1099.0,5495.0,Cash, Mumbai 
+ORD-500008,2026-11-30,CUST-6273,Football,Sports,4,,2996.0,Debit Card,Pune
+ORD-500204,2026-01-26,CUST-6916,USB-C Charger,Electronics,2,1199.0,2398.0,UPI,Kolkata
+ORD-500374,2026-10-24,CUST-6683,Dumbbell Pair 5kg,Sports,1,1799.0,1799.0,UPI,Delhi
+ORD-500263,2026-04-01,CUST-5721,Cotton T-Shirt,Clothing,4,499.0,1996.0,Credit Card,jAiPuR
+ORD-500327,2026-01-31,CUST-5170,Steel Water Bottle,Home & Kitchen,1,399.0,399.0,Net Banking,Pune
+ORD-500158,2026-04-24,CUST-6548,Bluetooth Speaker,Electronics,1,2499.0,2499.0,Credit Card,Chennai
+ORD-500272,2026-01-05,CUST-6309,  Wireless Mouse,Electronics,2,799.0,1598.0,Net Banking,Kolkata
+ORD-500142,2025-02-30,CUST-6789,Steel Water Bottle,Home & Kitchen,1,399.0,399.0,Credit Card,Ahmedabad
+ORD-500265,2026-08-20,CUST-6453,Almonds 500g,Groceries,8,549.0,4392.0,Credit Card,Kolkata
+ORD-500248,2026-02-28,CUST-5898,Breakfast Cereal,Groceries,3,249.0,747.0,Credit Card,Jaipur
+ORD-500244,2026-03-29,CUST-5092,Green Tea 100 Bags,Groceries,-3,299.0,1794.0,UPI,Kolkata
+ORD-500377,2026-05-17,CUST-6530,Laptop Stand,Electronics,1,1599.0,1599.0,Debit Card,Bengaluru
+ORD-500364,2026-04-13,CUST-5216,Almonds 500g,Groceries,1,549.0,549.0,Cash,Kolkata
+ORD-500156,2026-08-18,CUST-6505,Badminton Racket,Sports,7,1399.0,9793.0,Debit Card,Lucknow
+ORD-500285,2026-10-05,CUST-5897,Yoga Mat,Sports,2,899.0,1798.0,UPI,Lucknow
+ORD-500063,2026-06-12,CUST-5816,Table Lamp,Home & Kitchen,8,1099.0,8792.0,Credit Card,Jaipur
+ORD-500091,2026-08-21,CUST-6938,Football,Sports,1,749.0,749.0,UPI,Delhi
+ORD-500371,2026-03-02,CUST-5950,Laptop Stand,Electronics,7,1599.0,11193.0,UPI,Lucknow
+ORD-500191,2026-08-22,CUST-6373,Denim Jeans,Clothing,6,1499.0,8994.0,UPI,Lucknow
+ORD-500339,2026-02-14,CUST-5856,Cotton T-Shirt,Clothing,4,499.0,1996.0,UPI,Pune
+ORD-500084,2026-08-16,CUST-5333,Football,Sports,5,749.0,3745.0,Credit Card,Hyderabad
+ORD-500209,2026-04-10,CUST-6981,Basmati Rice 5kg,Groceries,2,649.0,1298.0,UPI,Jaipur
+ORD-500202,2026-12-09,CUST-5189,Breakfast Cereal,Groceries,3,249.0,747.0,Debit Card,Pune
+ORD-500376,2026-04-28,CUST-6880,wOoL sWeAtEr,Clothing,1,1899.0,1899.0,Credit Card,Jaipur
+ORD-500225,2026-05-16,CUST-6322,Denim Jeans,Clothing,7,1499.0,10493.0,Credit Card,Mumbai
+ORD-500357,2026-06-23,CUST-5170,Wool Sweater,Clothing,5,1899.0,9495.0,Cash,Pune
+ORD-500071,2026-08-12,CUST-6456,Yoga Mat,Sports,8,899.0,7192.0,Cash,Hyderabad
+ORD-500282,2026-10-25,CUST-5283,Almonds 500g,Groceries,2,549.0,1098.0,Credit Card,Mumbai
+ORD-500016,2026-10-05,CUST-5319,Bluetooth Speaker,Electronics,1,2499.0,2499.0,UPI,Mumbai
+ORD-500251,2026-04-04,CUST-5030,Steel Water Bottle,Home & Kitchen,1,399.0,399.0,Debit Card,Kolkata
+ORD-500029,2026-05-23,CUST-5783,Badminton Racket,Sports,4,1399.0,5596.0,Wallet,Chennai
+ORD-500352,2026-02-26,CUST-6401,Football,Sports & Outdoors,2,749.0,1498.0,Net Banking,Chennai
+ORD-500187,2026-04-01,CUST-5853,Basmati Rice 5kg,groceries,1,649.0,649.0,UPI,Pune
+ORD-500149,2026-08-25,CUST-5855,Wool Sweater,Clothing,8,1899.0,15192.0,UPI,Delhi
+ORD-500161,2026-04-16,CUST-6013,Football,Sports,6,749.0,4494.0,Debit Card,Chennai
+ORD-500131,2026-01-16,CUST-5841,Dumbbell Pair 5kg,Sports,6,1799.0,10794.0,UPI,Pune
+ORD-500103,2026-10-25,CUST-5305,Green Tea 100 Bags,Groceries,1,299.0,299.0,UPI,Bengaluru
+ORD-500307,2026-04-12,,Breakfast Cereal,Groceries,3,249.0,747.0,Wallet,Ahmedabad
+ORD-500301,2026-03-10,CUST-5602,Wireless Mouse,Electronics,4,799.0,3196.0,Debit Card,Ahmedabad
+ORD-500220,TBD,CUST-5696,Running Shoes,Clothing,1,2999.0,2999.0,UPI,Jaipur
+ORD-500095,2026-05-14,CUST-5843,Wool Sweater,Clothing,1,1899.0,1899.0,Credit Card,Bengaluru
+ORD-500363,2026-06-15,CUST-5033,Table Lamp,Home & Kitchen,1,1099.0,1099.0,Credit Card,Ahmedabad
+ORD-500359,2026-10-11,CUST-6905,Badminton Racket,Sports,2,1399.0,2798.0,Credit Card,Bengaluru
+ORD-500158,2026-04-24,CUST-6548,Bluetooth Speaker,Electronics,1,2499.0,2499.0,Credit Card,Chennai
+ORD-500201,2026-07-31,CUST-5375,Wireless Mouse,Electronics,1,799.0,799.0,UPI,Pune
+ORD-500089,2026-09-27,CUST-6207,Wireless Mouse,Electronics,4,799.0,3196.0,Debit Card,Mumbai
+ORD-500120,2026-09-29,CUST-5018,Storage Box,Home & Kitchen,2,349.0,698.0,Credit Card,Bengaluru
+ORD-500128,2026-11-08,CUST-6486,Bluetooth Speaker,Electronics,4,2499.0,9996.0,UPI,Lucknow
+ORD-500206,2026-02-03,CUST-5249,Football ,Sports,1,749.0,749.0,Debit Card,Pune
+ORD-500175,2026-12-10,CUST-5262,Badminton Racket,Sports,2,1399.0,2798.0,Credit Card,Mumbai
+ORD-500056,2026-02-03,CUST-6528,Green Tea 100 Bags,Groceries,1,299.0,299.0,Credit Card,Delhi
+ORD-500375,2026-10-31,CUST-6747,Wool Sweater,Clothing,-2,1899.0,3798.0,UPI,Mumbai
+ORD-500129,2026-02-10,CUST-5964,Laptop Stand,Electronics,3,1599.0,4797.0,Net Banking,Bengaluru
+ORD-500166,2026-06-24,CUST-6073,Rain Jacket,Clothing,3,2299.0,6897.0,Credit Card,Ahmedabad
+ORD-500078,2026-08-22,CUST-5810,Steel Water Bottle,Home & Kitchen,1,399.0,399.0,Credit Card,Kolkata
+ORD-500155,2026-04-19,CUST-5141,Skipping Rope,Sports,2,199.0,398.0,Wallet,Bengaluru
+ORD-500180,2026-02-28,CUST-5045,USB-C Charger,Electronics,4,1199.0,4796.0,Credit Card,Bengaluru
+ORD-500238,TBD,CUST-6763,Badminton Racket,Sports,1,1399.0,1399.0,Wallet,Jaipur
+ORD-500252,2026-10-07,CUST-6997,Wireless Mouse,Electronics,6,799.0,4794.0,Credit Card,Jaipur
+ORD-500346,2026-01-29,CUST-5351,Basmati Rice 5kg,Groceries,1,649.0,649.0,Debit Card,Kolkata
+ORD-500192,2026-11-05,CUST-6092,Ceramic Mug Set,Home & Kitchen,,699.0,699.0,Net Banking,Hyderabad
+ORD-500291,2026-02-18,CUST-5050,Badminton Racket,Sport,4,1399.0,5596.0,Cash,Chennai
+ORD-500222,2026-08-22,CUST-5042,Skipping Rope,Sports,2,199.0,437.8,Credit Card,Chennai
+ORD-500277,2026-07-07,CUST-5460,Denim Jeans,Clothing,6,1499.0,8994.0,UPI,
+ORD-500232,2026-07-20,CUST-5224,Almonds 500g,Groceries,1,549.0,549.0,Credit Card,Hyderabad
+ORD-500123,2026-08-03,CUST-5578,Badminton Racket,Sports,2,1399.0,2798.0,UPI,Jaipur
+ORD-500213,2026-10-26,CUST-6673,Table Lamp,Home & Kitchen,3,1099.0,3297.0,UPI,Ahmedabad
+ORD-500195,2026-03-04,CUST-5672,Steel Water Bottle,Home & Kitchen,4,399.0,1596.0,Cash,Hyderabad
+ORD-500253,2026-10-13,CUST-6729,Yoga Mat,Sports,5,899.0,4495.0,Net Banking,Jaipur
+ORD-500060,2026-04-28,CUST-6743,Denim Jeans,Clothing,3,1499.0,4497.0,UPI,Ahmedabad
+ORD-500283,2026-02-10,CUST-6414,Wireless Mouse,Electronics,1,799.0,799.0,UPI,Pune
+ORD-500122,2026-07-22,CUST-6982,Rain Jacket,Clothing,1,2299.0,2299.0,Debit Card,Ahmedabad
+ORD-500065,2026-05-10,CUST-5357,Basmati Rice 5kg,Groceries,1,649.0,649.0,Credit Card,Mumbai
+ORD-500107,2026-11-11,CUST-6664,Cotton T-Shirt,Clothing,1,499.0,499.0,Cash,Delhi
+ORD-500001,2026-06-06,CUST-6555,Football,Sports,2,749.0,1498.0,Debit Card,Chennai
+ORD-500337,2026-04-04,CUST-6896,Denim Jeans,Clothing,2,1499.0,2998.0,UPI,Pune
+ORD-500270,2026-06-02,CUST-5087,COTTON T-SHIRT,Clothing,5,499.0,2495.0,Credit Card,Kolkata
+ORD-500230,2026-06-25,CUST-6297,Yoga Mat,Sports,1,899.0,899.0,UPI,Pune
+ORD-500179,2026-01-15,CUST-5698,Non-Stick Pan,Home & Kitchen,0,1299.0,2598.0,Debit Card,Ahmedabad
+ORD-500290,2026-01-26,CUST-6101,Laptop Stand,Electronics,2,1599.0,3198.0,Net Banking,Delhi
+ORD-500317,2026-12-06,CUST-5992,Skipping Rope,Sports,1,199.0,199.0,Credit Card,Pune
+ORD-500288,2026-07-17,CUST-5564,Non-Stick Pan,Home & Kitchen,1,1299.0,1299.0,Debit Card,Ahmedabad
+ORD-500293,2026-03-10,CUST-5880,Breakfast Cereal,Groceries,4,249.0,996.0,Credit Card,Jaipur
+ORD-500247,2026-10-14,CUST-6604,Green Tea 100 Bags,Groceries,1,299.0,299.0,UPI,Mumbai
+ORD-500013,2026-11-27,CUST-6943,Wool Sweater,Clothing,4,1899.0,7596.0,Debit Card,Hyderabad
+ORD-500147,2026-10-03,CUST-5012,Wireless Mouse,Electronics,4,799.0,3196.0,Wallet,mUmBaI
+ORD-500212,2026-04-14,CUST-5693,Almonds 500g,Food & Grocery,3,549.0,1647.0,Credit Card,Delhi
+ORD-500130,2026-09-19,CUST-6749,Basmati Rice 5kg,Groceries,1,649.0,649.0,Credit Card,Jaipur
+ORD-500074,2026-04-25,CUST-6111,USB-C Charger,Electronics,2,1199.0,2398.0,Debit Card,Delhi
+ORD-500360,2026-03-06,CUST-5256,Cotton T-Shirt,Clothing,4,499.0,1996.0,UPI,Ahmedabad
+ORD-500261,2026-05-08,CUST-6990,Olive Oil 1L,Groceries,1,899.0,899.0,UPI,Bengaluru
+ORD-500099,2026-07-26,CUST-6160,Steel Water Bottle,Home & Kitchen,1,399.0,399.0,Credit Card,Lucknow
+ORD-500044,2026-01-28,CUST-5130,Denim Jeans,Clothing,2,1499.0,2998.0,Cash,Lucknow
+ORD-500181,2026-12-03,CUST-5944,Olive Oil 1L,Groceries,1,899.0,899.0,Debit Card,Ahmedabad
+ORD-500169,2026-11-15,CUST-6625,Almonds 500g,Groceries,3,549.0,1647.0,Credit Card,Hyderabad
+ORD-500258,2026-03-22,CUST-6649,Laptop Stand,Electronics,2,1599.0,3198.0,UPI,Pune
+ORD-500182,2026-10-28,CUST-5780,Laptop Stand,Electronics,1,1599.0,1599.0,Debit Card,Pune
+ORD-500153,2026-03-07,CUST-6327,Football,Sports,1,749.0,749.0,Debit Card,Chennai
+ORD-500379,2026-11-13,CUST-6961,Badminton Racket,Sports,2,1399.0,2798.0,Credit Card,Bengaluru
+ORD-500275,2026-05-21,CUST-6086,Denim Jeans,Clothing,1,1499.0,1499.0,Debit Card,Chennai
+ORD-500017,2026-01-28,CUST-6119,Basmati Rice 5kg,Groceries,1,649.0,649.0,Net Banking,Bengaluru
+ORD-500019,2026-08-11,CUST-6952,Laptop Stand,Electronics,2,1599.0,3198.0,,Delhi
+ORD-500241,2026-09-01,CUST-5273,Basmati Rice 5kg,Groceries,1,649.0,649.0,Net Banking,Jaipur
+ORD-500368,2025/00/15,CUST-6786,Storage Box,Home & Kitchen,1,349.0,349.0,UPI,Kolkata
+ORD-500102,2026-03-01,CUST-6715,Running Shoes,Clothing,2,2999.0,5998.0,,Ahmedabad
+ORD-500242,2026-04-24,CUST-6190,Ceramic Mug Set,Home & Kitchen,6,699.0,4194.0,Debit Card,Lucknow
+ORD-500353,2026-12-06,CUST-6964,Green Tea 100 Bags,Groceries,8,299.0,2392.0,UPI,Kolkata
+ORD-500332,2026-09-25,CUST-6711,Noise Cancelling Headphones,Electronics,2,5999.0,13197.8,Credit Card,Lucknow
+ORD-500075,2026-11-09,CUST-5957,Skipping Rope,Sports,5,199.0,995.0,UPI,Delhi
+ORD-500194,2026-03-24,CUST-6007,Wool Sweater,Clothing,3,1899.0,5697.0,Net Banking,Chennai
+ORD-500033,2026-10-07,CUST-5315,Steel Water Bottle,Home & Kitchen,10,399.0,3990.0,Cash,
+ORD-500069,2026-04-30,CUST-6122,Dumbbell Pair 5kg,Sports,1,1799.0,1799.0,Cash,Kolkata
+ORD-500243,2026-08-14,CUST-5723,Green Tea 100 Bags,Groceries,2,299.0,538.2,UPI,Chennai
+ORD-500027,2026-10-21,CUST-6771,Cotton T-Shirt,Clothing,6,499.0,2994.0,UPI,Pune
+ORD-500310,2026-06-25,CUST-6017,Skipping Rope,Sports,1,,199.0,Credit Card,Pune
+ORD-500090,2026-09-25,CUST-6327,Green Tea 100 Bags,Groceries,9,299.0,2691.0,Debit Card,Bengaluru
+ORD-500057,2026-12-05,,Almonds 500g,Groceries,3,549.0,1647.0,Net Banking,Kolkata
+ORD-500150,2026-01-02,CUST-6468,Almonds 500g,Groceries,3,549.0,1647.0,Debit Card,Bengaluru
+ORD-500058,2026-02-23,CUST-5178,Badminton Racket,Sports,2,1399.0,2798.0,,Mumbai
+ORD-500029,2026-05-23,CUST-5783,Badminton Racket,Sports,4,1399.0,5596.0,Wallet,Chennai
+ORD-500112,2026-04-01,CUST-5111,Rain Jacket,Clothing,2,2299.0,,Credit Card,Lucknow
+ORD-500157,2026-12-31,CUST-5204,badminton racket,Sports,6,1399.0,8394.0,Cash,Lucknow
+ORD-500302,2026-09-21,CUST-5104,Table Lamp,Home & Kitchen,5,1099.0,5495.0,Debit Card,Bengaluru
+ORD-500218,,CUST-5340,Running Shoes,Clothing,1,2999.0,2999.0,Credit Card,Mumbai
+ORD-500173,2026-05-23,CUST-6696,Ceramic Mug Set,Home & Kitchen,2,699.0,1398.0,Wallet,Chennai
+ORD-500306,2026-10-16,CUST-5507,Denim Jeans,Clothing,10,1499.0,14990.0,Debit Card,Bengaluru
+ORD-500311,2026-08-29,CUST-6659,Almonds 500g,Groceries,2,549.0,1098.0,Net Banking,Ahmedabad
+ORD-500341,2026-03-25,CUST-6786,USB-C Charger,Electronics,3,1199.0,3597.0,Cash,Delhi
+ORD-500198,2026-12-09,CUST-6203,Denim Jeans,Clothing,1,1499.0,1499.0,UPI,Pune
+ORD-500023,2026-05-31,CUST-5837,Ceramic Mug Set,Home & Kitchen,2,699.0,1398.0,Credit Card,Kolkata
+ORD-500240,2026-09-02,CUST-6020,Table Lamp,Home & Kitchen,1,1099.0,1099.0,Cash,Hyderabad
+ORD-500135,2026-07-27,CUST-5482,Table Lamp,Home & Kitchen,1,1099.0,1099.0,Debit Card,Mumbai
+ORD-500005,2026-12-04,CUST-6900,Wool Sweater,Clothing,1,1899.0,1899.0,UPI,Ahmedabad
+ORD-500113,2026-01-25,CUST-5344,Table Lamp,Home & Kitchen,-5,1099.0,6594.0,Debit Card,Ahmedabad
+ORD-500082,2026-09-29,CUST-6858,Bluetooth Speaker,Electronics,1,2499.0,2499.0,Debit Card,Hyderabad
+ORD-500132,2026-01-04,  CUST-6422,Dumbbell Pair 5kg,Sports,4,1799.0,7196.0,Wallet,Ahmedabad
+ORD-500045,2026-03-26,CUST-6575,Almonds 500g,Groceries,2,549.0,1098.0,cash,Hyderabad
+ORD-500215,2026-11-10,CUST-6564,Yoga Mat,Sports,1,899.0,899.0,Credit Card,Lucknow
+ORD-500114,0000-00-00,CUST-6260,Breakfast Cereal,Groceries,8,249.0,1992.0,Cash,Chennai
+ORD-500223,2026-06-08,CUST-6469,Steel Water Bottle,Home & Kitchen,1,399.0,399.0,Credit Card,Lucknow
+ORD-500120,2026-09-29,CUST-5018,Storage Box,Home & Kitchen,2,349.0,698.0,Credit Card,Bengaluru
+ORD-500235,2026-01-05,CUST-6420,Badminton Racket,Sports,9,1399.0,12591.0,Debit Card,kolkata
+ORD-500097,2026-11-12,CUST-6010,Breakfast Cereal,Groceries,6,249.0,1494.0,Credit Card,  Hyderabad
+ORD-500233,2026-04-13,CUST-6288,Laptop Stand,Electronics,1,1599.0,15990.0,Cash,Pune
+ORD-500067,2026-11-14,CUST-5772,Non-Stick Pan,Home & Kitchen,1,1299.0,,Credit Card,Delhi
+ORD-500228,2026-02-09,CUST-5538,Running Shoes,Clothing,1,2999.0,2999.0,Cash,Jaipur
+ORD-500025,2026-05-03,CUST-5017,Dumbbell Pair 5kg,Sports,3,1799.0,5397.0,Credit Card,kOlKaTa
+ORD-500250,2026-02-02,CUST-5304,Breakfast Cereal,Groceries,2,249.0,498.0,UPI,Bengaluru  
+ORD-500022,2026-03-22,CUST-5106,Breakfast Cereal,Groceries,2,249.0,498.0,UPI,Hyderabad
+ORD-500076,2026-07-03,CUST-6443,Football,Sports,8,749.0,5992.0,Debit Card,Ahmedabad
+ORD-500303,2026-08-03,CUST-6339,Noise Cancelling Headphones,Electronics,4,5999.0,23996.0,Credit Card,Lucknow
+ORD-500216,2026-08-23,CUST-6322,Ceramic Mug Set,Home & Kitchen,2,699.0,1398.0,Debit Card,Delhi
+ORD-500278,2026-12-29,CUST-6553,Non-Stick Pan,Home & Kitchen,7,1299.0,9093.0,Debit Card,Delhi
+ORD-500336,2026-02-21,CUST-6023,dUmBbElL pAiR 5kG,Sports,2,1799.0,3598.0,Credit Card,Pune
+ORD-500144,2026-09-10,CUST-6958,Almonds 500g,Groceries,4,549.0,1976.4,Cash,Mumbai
+ORD-500083,2026-04-11,CUST-5716,Table Lamp,Home & Kitchen,7,1099.0,7693.0,Credit Card,Kolkata
+ORD-500256,2026-04-11,CUST-5178,Almonds 500g,Groceries,1,549.0,549.0,UPI,Pune
+ORD-500010,2026-04-12,CUST-6947,USB-C Charger,Electronics,4,1199.0,4796.0,UPI,Chennai
+ORD-500101,2026-06-02,CUST-5939,Yoga Mat,Sports,5,899.0,4495.0,Cash,Bengaluru
+ORD-500141,2026-02-15,CUST-6519,Running Shoes,Clothing,2,2999.0,5998.0,UPI,Mumbai
+ORD-500279,2026-02-22,CUST-5340,Football,Sports,3,749.0,2247.0,Net Banking,Bengaluru
+ORD-500378,2026-09-16,CUST-5098,Non-Stick Pan,Home & Kitchen,1,1299.0,1299.0,UPI,Delhi
+ORD-500077,2026-04-20,,Dumbbell Pair 5kg,Sports,3,1799.0,5397.0,Cash,Mumbai
+ORD-500151,2026-04-19,CUST-6424,Running Shoes,Clothing,1,2999.0,2999.0,Cash,Jaipur
+ORD-500087,2026-09-08,CUST-5322,Non-Stick Pan,Home & Kitchen,1,1299.0,1623.75,Credit Card,Pune
+ORD-500334,2026-09-07,CUST-5074,Football,Sports,4,749.0,2996.0,UPI,Lucknow
+ORD-500186,2026-01-01,CUST-6896,Table Lamp,Home/Kitchen,2,1099.0,2198.0,Cash,Bengaluru
+ORD-500014,2026-09-13,CUST-5860, Non-Stick Pan ,Home & Kitchen,1,1299.0,1299.0,Credit Card,Jaipur
+ORD-500015,2026-06-28,CUST-6229,Basmati Rice 5kg,Groceries,2,649.0,1298.0,Net Banking,Bengaluru
+ORD-500098,2026-12-04,CUST-5313,Noise Cancelling Headphones,Electronics,1,5999.0,5999.0,Debit Card,Chennai
+ORD-500064,2026-07-30,CUST-6943,Steel Water Bottle,Home & Kitchen,3,399.0,1197.0,Debit Card,Ahmedabad
+ORD-500032,2026-05-28,CUST-6103,Steel Water Bottle,Home & Kitchen,2,399.0,798.0,UPI,Chennai
+ORD-500174,2026-08-15,CUST-5062,Table Lamp,Home & Kitchen,4,1099.0,4396.0,Net Banking,Kolkata
+ORD-500273,2026-03-22,CUST-6328,Table Lamp,Home & Kitchen,3,1099.0,3297.0,UPI,Jaipur 
+ORD-500184,2025-13-01,CUST-5033,Yoga Mat,Sports,1,899.0,899.0,Credit Card,Jaipur
+ORD-500224,2026-10-22,CUST-5192,USB-C Charger,Electronics,1,1199.0,1199.0,Debit Card,Lucknow
+ORD-500262,2026-09-06,CUST-6823,Noise Cancelling Headphones,Electronics,6,5999.0,35994.0,UPI,Pune
+ORD-500257,2026-09-20,CUST-5441,aLmOnDs 500G,Groceries,1,549.0,549.0,Wallet,Pune
+ORD-500020,2026-03-28,CUST-5858,Storage Box,Home & Kitchen,1,349.0,349.0,Credit Card,Jaipur
+ORD-500180,2026-02-28,CUST-5045,USB-C Charger,Electronics,4,1199.0,4796.0,Credit Card,Bengaluru
+ORD-500254,2026-06-26,CUST-6965,Storage Box,Home & Kitchen,1,349.0,349.0,Debit Card,Delhi
+ORD-500304,2026-01-04,CUST-5868,Ceramic Mug Set,Home & Kitchen,8,699.0,5592.0,Net Banking,Mumbai
+ORD-500255,2026-02-10,CUST-5179,Non-Stick Pan,Home & Kitchen,8,1299.0,10392.0,Net Banking,Ahmedabad
+ORD-500061,2026-06-01,CUST-5252,Laptop Stand,Electronics,1,1599.0,1599.0,UPI,Kolkata
+ORD-500320,2026-09-20,CUST-5537,Yoga Mat,Sports,4,899.0,3236.4,UPI,Pune
+ORD-500040,2026-12-26,CUST-5915,Wool Sweater,Clothing,1,1899.0,1899.0,UPI,Bengaluru
+ORD-500118,2026-05-04,CUST-5123,Ceramic Mug Set,Home & Kitchen,,699.0,699.0,Credit Card,Jaipur
+ORD-500007,2026-04-12,CUST-6027,Olive Oil 1L,Groceries,7,899.0,6293.0,UPI,Mumbai
+ORD-500344,2026-07-18,CUST-5392,Badminton Racket,Sports,1,1399.0,1399.0,Cash,Kolkata
+ORD-500260,2026-02-04,CUST-5861 ,Basmati Rice 5kg,Groceries,2,649.0,1298.0,Credit Card,Bengaluru
+ORD-500221,2026-06-20,CUST-6847,USB-C Charger,Electronics,1,1199.0,1199.0,Cash, Ahmedabad 
+ORD-500315,2026-04-02,CUST-5238,Yoga Mat,Sports,2,899.0,1798.0,uPi,Pune
+ORD-500137,2026-09-03,CUST-6164,Basmati Rice 5kg,Groceries,8,649.0,5192.0,Credit Card,Jaipur
+ORD-500234,2026-10-04,CUST-6834,Football,Sports,2,749.0,1498.0,Debit Card,Lucknow
+ORD-500170,2026-10-19,CUST-6749,Steel Water Bottle,Home & Kitchen,9,399.0,3591.0,Net Banking,Chennai
+ORD-500343,2026-09-09,CUST-5267,Denim Jeans,Clothing,7,1499.0,10493.0,cash,Ahmedabad
+ORD-500052,2026-08-07,CUST-6544,Almonds 500g,Groceries,2,549.0,1098.0,UPI,Mumbai
+ORD-500059,2026-03-18,CUST-6746,Storage Box,Home & Kitchen,8,349.0,2792.0,Net Banking,Delhi
+ORD-500372,2026-05-10,CUST-6492,Wool Sweater,Clothing,2,1899.0,3798.0,UPI,Chennai
+ORD-500088,2026-01-18,CUST-5831,bLuEtOoTh SpEaKeR,Electronics,3,2499.0,7497.0,Net Banking,Lucknow
+ORD-500139,2026-11-22,CUST-5110,Laptop Stand,Electronics,1,1599.0,1599.0,UPI,Bengaluru
+ORD-500227,2026-01-31,CUST-6558,Breakfast Cereal,Groceries,2,249.0,498.0,Wallet,Bengaluru
+ORD-500138,2026-05-15,CUST-6016,Ceramic Mug Set,Home & Kitchen,2,699.0,1398.0,UPI, Delhi 
+ORD-500323,2026-09-18,CUST-6437,Yoga Mat,Sports,3,899.0,2697.0,Debit Card,Mumbai
+ORD-500214,2026-09-16,CUST-6008,Basmati Rice 5kg,Groceries,5,649.0,3245.0,Debit Card,Ahmedabad
+ORD-500350,2026-04-02,CUST-6166,Steel Water Bottle,Home & Kitchen,4,399.0,1596.0,UPI,Hyderabad
+ORD-500266,2026-02-08,CUST-6206,Storage Box,Home & Kitchen,4,349.0,1396.0,UPI, Lucknow 
+ORD-500035,2026-10-17,CUST-5563,Table Lamp,Home & Kitchen,8,1099.0,8792.0,Cash,Bengaluru
+ORD-500351,2026-06-17,CUST-6446,Football,Sports,2,,1498.0,Cash,Delhi
+ORD-500085,2026-06-07,CUST-6249,Skipping Rope,Sports,2,199.0,398.0,Credit Card,Lucknow
+ORD-500229,2026-10-08,CUST-6601,Wireless Mouse,Electronics,1,799.0,799.0,Cash,Delhi
+ORD-500171,2026-01-30,CUST-6581,Wool Sweater,Clothing,5,1899.0,9495.0,UPI,Jaipur
+ORD-500009,2026-02-13,CUST-6361,Table Lamp,Home & Kitchen,2,1099.0,2198.0,Net Banking,Hyderabad
+ORD-500208,2026-10-18,CUST-5878,Table Lamp,Home & Kitchen,1,1099.0,1099.0,Cash,Hyderabad
+ORD-500072,2026-12-13,CUST-5283,Running Shoes,Clothing,5,2999.0,14995.0,UPI,Delhi
+ORD-500287,2026-07-30,CUST-6971,Ceramic Mug Set,Home & Kitchen,1,699.0,699.0,upi,Mumbai
+ORD-500347,2026-05-05,CUST-5302,Almonds 500g,Groceries,2,549.0,1098.0,Credit Card,Kolkata
+ORD-500330,2026-07-19,CUST-6910,Rain Jacket,Clothing,3,2299.0,6897.0,UPI,Delhi
+ORD-500349,2026-01-14,CUST-6851, Running Shoes ,Clothing,1,2999.0,2999.0,Cash,Pune
+ORD-500146,2026-09-16,CUST-5423,Breakfast Cereal,Groceries,1,249.0,249.0,Credit Card,Bengaluru
+ORD-500289,2026-06-29,CUST-5530,Laptop Stand,Electronics,1,1599.0,1599.0,Credit Card,bengaluru
+ORD-500066,2026-09-09,CUST-5527,Wool Sweater,Clothing,4,1899.0,7596.0,Credit Card,Mumbai
+ORD-500219,not a date,CUST-5188,Laptop Stand,Electronics,5,1599.0,7995.0,Credit Card,Mumbai
+ORD-500055,2026-09-04,   CUST-5553   ,Laptop Stand,Electronics,1,1599.0,1599.0,Debit Card,Kolkata
+ORD-500286,2026-11-03,CUST-6502,Rain Jacket,Clothing,4,2299.0,9196.0,Credit Card,Chennai
+ORD-500068,2026-05-12,CUST-6016,Storage Box,Home & Kitchen,1,349.0,349.0,Credit Card,Ahmedabad
+ORD-500026,2026-08-21,CUST-5502,Yoga Mat,Sports,7,899.0,6293.0,UPI,Hyderabad
+ORD-500049,2026-09-26,CUST-5856,USB-C Charger,Electronics,3,1199.0,3597.0,Credit Card,Chennai
+ORD-500271,2026-09-30,  CUST-6469,Non-Stick Pan,Home & Kitchen,4,1299.0,5196.0,Credit Card,Mumbai
+ORD-500168,2026-06-18,CUST-6748,Wireless Mouse,Electronics,2,799.0,1598.0,,Hyderabad
+ORD-500002,2026-07-25,CUST-5524,Football,Sports,2,749.0,1498.0,Debit Card,Jaipur
+ORD-500174,2026-08-15,CUST-5062,Table Lamp,Home & Kitchen,4,1099.0,4396.0,Net Banking,Kolkata
+ORD-500050,2026-08-21,CUST-5555,Green Tea 100 Bags,Groceries,5,299.0,1495.0,Debit Card,Delhi
+ORD-500299,2026-04-17,CUST-5026,sKiPpInG rOpE,Sports,2,199.0,398.0,Credit Card,Mumbai
+ORD-500051,2026-07-09,CUST-6215,Non-Stick Pan,Home & Kitchen,10,1299.0,12990.0,Cash,Jaipur
+ORD-500297,2026-11-21,CUST-5061,Dumbbell Pair 5kg,Sports,4,1799.0,3598.0,Debit Card,Delhi
+ORD-500367,2026-11-13,CUST-6857,Storage Box,Home & Kitchen,2,349.0,698.0,Net Banking,Hyderabad
+ORD-500100,2026-01-08,CUST-5964,Bluetooth Speaker,Electronics,7,2499.0,17493.0,Cash,Jaipur
+ORD-500177,2026-10-27,CUST-6387,Green Tea 100 Bags,Groceries,0,299.0,1495.0,UPI,Jaipur
+ORD-500338,2026-05-31,CUST-6283,Basmati Rice 5kg,Groceries,2,649.0,1298.0,Cash,Lucknow
+ORD-500189,2026-01-30,CUST-6092,Dumbbell Pair 5kg,Sports,1,1799.0,1799.0,Credit Card,Chennai
+ORD-500328,2026-05-21,CUST-5140,Yoga Mat,Sports & Outdoors,1,899.0,899.0,UPI,Ahmedabad
+ORD-500356,2026-01-19,CUST-6555,Cotton T-Shirt,Clothing,1,499.0,,Net Banking,Hyderabad
+ORD-500094,2026-12-22,CUST-6219,Dumbbell Pair 5kg,Sports,1,1799.0,1799.0,Cash,Mumbai
+ORD-500264,2026-02-23,CUST-5973,Badminton Racket,Sports,1,1399.0,1399.0,UPI,Lucknow
+ORD-500104,2026-01-19,CUST-5626,Almonds 500g,Groceries,2,549.0,1098.0,Cash,Mumbai
+ORD-500117,2026-01-14,CUST-6050,Dumbbell Pair 5kg,Sports,1,1799.0,1799.0,UPI,Hyderabad
+ORD-500092,2026-06-29,CUST-5521,Dumbbell Pair 5kg,Sports,7,1799.0,12593.0,Cash,Ahmedabad
+ORD-500062,2026-07-15,CUST-5617,Table Lamp,Home & Kitchen,2,1099.0,2417.8,Debit Card,Ahmedabad
+ORD-500369,2026-10-09,CUST-5526,Wireless Mouse,Electronics,0,799.0,799.0,Credit Card,Chennai
+ORD-500188,2026-08-22,,Dumbbell Pair 5kg,Sports,1,1799.0,1799.0,Debit Card,Pune
+ORD-500329,2026-10-20,CUST-5646,Green Tea 100 Bags,Groceries,1,299.0,299.0,UPI,Jaipur
+ORD-500012,2026-06-22,CUST-6953,Steel Water Bottle,Home & Kitchen,3,399.0,1197.0,UPI,Jaipur
+ORD-500241,2026-09-01,CUST-5273,Basmati Rice 5kg,Groceries,1,649.0,649.0,Net Banking,Jaipur
+ORD-500280,2026-03-14,CUST-6800,Non-Stick Pan,Home & Kitchen,4,1299.0,5196.0,UPI,Mumbai
+ORD-500105,2026-10-20,CUST-6294,Green Tea 100 Bags,Groceries,9,299.0,2691.0,Debit Card,Jaipur
+ORD-500340,2026-03-14,CUST-6532,USB-C Charger,Electronics,6,1199.0,7194.0,UPI,Hyderabad
+ORD-500267,2026-05-22,CUST-5649,Cotton T-Shirt,Clothing,3,499.0,1497.0,UPI,Delhi  
+ORD-500237,2026-05-16,CUST-5120,Green Tea 100 Bags,Groceries,,299.0,299.0,Net Banking,Chennai
+ORD-500028,2026-11-14,CUST-6852,Steel Water Bottle,Home & Kitchen,2,399.0,798.0,Cash,Chennai
+ORD-500268,2026-04-03,CUST-5529,Running Shoes,Clothing,1,2999.0,2999.0,Credit Card,Mumbai
+ORD-500128,2026-11-08,CUST-6486,Bluetooth Speaker,Electronics,4,2499.0,9996.0,UPI,Lucknow
+ORD-500185,2026-06-30,CUST-5680,Cotton T-Shirt,Clothing,2,499.0,998.0,UPI,Delhi
+ORD-500030,2026-01-27,CUST-5663,Laptop Stand,Electronics,1,1599.0,1599.0,Debit Card,Lucknow
+ORD-500308,2026-07-30,CUST-5988,Skipping Rope,Sports,2,199.0,398.0,Wallet,Hyderabad
+ORD-500111,2026-08-29,CUST-6230,Green Tea 100 Bags,Groceries,1,299.0,299.0,Credit Card,Mumbai
+ORD-500312,2026-02-07,CUST-6924,Olive Oil 1L,Groceries,5,899.0,4495.0,Debit Card,Bengaluru
+ORD-500300,2026-11-11,CUST-5552,Yoga Mat ,Sports,2,899.0,1798.0,Cash,Bengaluru
+ORD-500011,2026-08-28,CUST-5334,Basmati Rice 5kg,Groceries,2,649.0,1298.0,debit card,Delhi
+ORD-500053,2026-07-09,CUST-6679,Laptop Stand,Electronics,2,1599.0,3198.0,Debit Card,Hyderabad
+ORD-500047,2026-05-26,CUST-6363,Skipping Rope,Sports,3,199.0,597.0,Cash,Mumbai
+ORD-500121,2026-09-23,CUST-5400,Non-Stick Pan,Home & Kitchen,6,1299.0,7794.0,Cash,Kolkata
+ORD-500136,2026-06-16,CUST-6670,Rain Jacket,Clothing,2,2299.0,4598.0,Cash,Jaipur
+ORD-500081,2026-09-21,CUST-5531,Noise Cancelling Headphones,Electronics,1,5999.0,5999.0,Cash,Ahmedabad
+ORD-500046,2026-07-03,CUST-6878,Running Shoes,Clothing,1,2999.0,2999.0,Debit Card,Chennai
+ORD-500048,2026-11-04,CUST-6924,Wool Sweater,Clothing,5,1899.0,9495.0,UPI,Chennai
+ORD-500036,2026-02-19,CUST-5737,Cotton T-Shirt,Clothing,1,499.0,499.0,Credit Card,Kolkata
+ORD-500003,2026-07-03,CUST-6111,Skipping Rope,Sports,8,199.0,1592.0,Credit Card,Hyderabad
+ORD-500152,2026-01-08,CUST-5618,Wireless Mouse,Electronics,2,,1598.0,UPI,Pune
+ORD-500319,,CUST-5965,Storage Box,Home & Kitchen,1,349.0,349.0,Credit Card,Ahmedabad
+ORD-500037,2026-03-29,CUST-5961,Wireless Mouse,Electronics,2,799.0,1598.0,Wallet,Hyderabad
+ORD-500018,2026-10-29,CUST-5381,Rain Jacket,Clothing,3,2299.0,6897.0,Cash,Jaipur
+ORD-500361,2026-01-11,CUST-5279,Noise Cancelling Headphones,Electronics,2,5999.0,11998.0,Debit Card,Delhi
+ORD-500164,2026-07-06,CUST-6232,Laptop Stand,Electronics,2,1599.0,3198.0,Cash,Delhi
+ORD-500224,2026-10-22,CUST-5192,USB-C Charger,Electronics,1,1199.0,1199.0,Debit Card,Lucknow
+ORD-500324,2026-01-07,CUST-6449,Yoga Mat,Sports,2,899.0,1798.0,Credit Card,Chennai
+ORD-500148,2026-06-05,CUST-6736,Running Shoes,clothing,1,2999.0,2999.0,UPI,Lucknow
+ORD-500141,2026-02-15,CUST-6519,Running Shoes,Clothing,2,2999.0,5998.0,UPI,Mumbai
+ORD-500317,2026-12-06,CUST-5992,Skipping Rope,Sports,1,199.0,199.0,Credit Card,Pune
+ORD-500333,2026-11-14,CUST-6934,Badminton Racket,Sports,2,1399.0,2798.0,Cash,Mumbai
+ORD-500217,2026-05-31,CUST-5258,Noise Cancelling Headphones,Electronics,3,5999.0,17997.0,Credit Card,Bengaluru
+ORD-500321,2026-04-21,CUST-6133,Noise Cancelling Headphones,Electronics,1,5999.0,5999.0,Debit Card,Mumbai
+ORD-500325,2026-06-29,CUST-6056,Laptop Stand,Electronics,2,1599.0,3198.0,Debit Card,Chennai
+ORD-500005,2026-12-04,CUST-6900,Wool Sweater,Clothing,1,1899.0,1899.0,UPI,Ahmedabad
+ORD-500108,2026-05-13,CUST-5793,Basmati Rice 5kg,Groceries,9,649.0,5841.0,Debit Card,Lucknow
+ORD-500003,2026-07-03,CUST-6111,Skipping Rope,Sports,8,199.0,1592.0,Credit Card,Hyderabad
+ORD-500176,2026-01-13,CUST-6396,Bluetooth Speaker,Electronics,1,2499.0,2499.0,Cash,Hyderabad
+ORD-500245,2026-09-09,CUST-5579,Dumbbell Pair 5kg,Sports,2,1799.0,3598.0,Debit Card,Lucknow
+ORD-500370,2026-05-03,CUST-6922,Badminton Racket,Sports,1,1399.0,1399.0,Net Banking,Kolkata
+ORD-500205,2026-08-05,CUST-5653,Skipping Rope,Sports,2,199.0,398.0,Credit Card,Ahmedabad
+ORD-500365,2026-06-15,CUST-5346,Rain Jacket,clothing,1,2299.0,2299.0,Debit Card,Jaipur
+ORD-500143,2026-11-28,CUST-6465,Almonds 500g,Groceries,4,549.0,2196.0,Debit Card, Mumbai 
+ORD-500314,2026-04-17,CUST-5639,Breakfast Cereal,Groceries,2,249.0,498.0,UPI,Chennai
+ORD-500196,,CUST-6244,Football,Sports,3,749.0,2247.0,Debit Card,Chennai
+ORD-500082,2026-09-29,CUST-6858,Bluetooth Speaker,Electronics,1,2499.0,2499.0,Debit Card,Hyderabad
+ORD-500079,2026-03-18,CUST-6469,Yoga Mat,Sports,1,899.0,899.0,Credit Card,
+ORD-500298,2026-04-04,CUST-6952,Badminton Racket,Sports,5,1399.0,6995.0,UPI,
+ORD-500163,2026-06-25,CUST-6782,Football,Sports,5,749.0,3745.0,Cash,Bengaluru
+ORD-500021,2026-05-06,CUST-5472,Dumbbell Pair 5kg,sports,1,1799.0,1799.0,Credit Card,Delhi
+ORD-500043,2026-02-23,CUST-5378,Wool Sweater,Clothing,2,1899.0,3798.0,Cash,Ahmedabad
+ORD-500125,2026-03-26,CUST-5599,Badminton Racket,Sports,1,1399.0,1399.0,UPI,Delhi
+ORD-500269,2026-06-02,CUST-5606,Wireless Mouse,electronics,2,799.0,1598.0,Credit Card,Chennai
+ORD-500274,2026-05-05,CUST-6790,Ceramic Mug Set,Home & Kitchen,3,699.0,2097.0,UPI,Bengaluru
+ORD-500284,2026-04-02,CUST-6609,Bluetooth Speaker,Electronics,4,2499.0,9996.0,Cash,Kolkata
+ORD-500140,2026-07-11,CUST-5171,Wireless Mouse,Electronics,3,799.0,2397.0,Cash,Pune
+ORD-500115,2026-08-08,CUST-5368,Green Tea 100 Bags,Groceries,9,299.0,2691.0,,Lucknow
+ORD-500031,2026-05-23,CUST-5871,Storage Box,Home & Kitchen,2,349.0,698.0,UPI,Mumbai
+ORD-500236,2026-06-15,CUST-5507,Ceramic Mug Set,Home & Kitchen,3,699.0,2097.0,Cash,Pune
+ORD-500281,2026-01-13,CUST-5485,Non-Stick Pan,Home & Kitchen,4,1299.0,5196.0,Credit Card,Hyderabad
+ORD-500231,2026-05-08,CUST-6649,Basmati Rice 5kg,Groceries,2,649.0,1298.0,Cash,aHmEdAbAd
+ORD-500165,2026-04-11,CUST-5509  ,Olive Oil 1L,Groceries,1,899.0,899.0,UPI,Chennai
+ORD-500259,2026-04-13,CUST-5957,Almonds 500g,Groceries,5,549.0,2745.0,Credit Card,Jaipur
+ORD-500225,2026-05-16,CUST-6322,Denim Jeans,Clothing,7,1499.0,10493.0,Credit Card,Mumbai
+ORD-500226,2026-05-28,CUST-6906,green tea 100 bags,Groceries,2,299.0,598.0,UPI,Kolkata
+ORD-500354,2026-08-21,CUST-5504,Almonds 500g,Groceries,3,549.0,1647.0,Cash,Mumbai
+ORD-500331,2026-02-19,CUST-6202,Bluetooth Speaker,Electronics,3,2499.0,7497.0,Cash,Pune
+ORD-500145,2026-09-05,CUST-5566,Bluetooth Speaker  ,Electronics,2,2499.0,4998.0,Credit Card,Lucknow
+ORD-500203,2026-07-23,CUST-6976,Wool Sweater,Clothing,1,1899.0,1899.0,Debit Card,Lucknow
+ORD-500348,2026-03-11,CUST-6252,Green Tea 100 Bags,Groceries,1,299.0,299.0,UPI,Lucknow
+ORD-500070,2026-07-05,CUST-6905,Running Shoes,Clothing,5,2999.0,14995.0,Debit Card,Lucknow
+ORD-500211,2026-08-09,CUST-5063,Breakfast Cereal,Groceries,4,249.0,996.0,UPI,Bengaluru
+ORD-500276,2026-12-29,CUST-5181,Basmati Rice 5kg,Groceries,1,649.0,649.0,uPi,Kolkata
+ORD-500253,2026-10-13,CUST-6729,Yoga Mat,Sports,5,899.0,4495.0,Net Banking,Jaipur
+ORD-500159,2026-05-07,CUST-5918,Noise Cancelling Headphones,Electronics,6,5999.0,35994.0,Cash,Jaipur
+ORD-500134,2026-05-24,CUST-6924,USB-C Charger,Electronics,5,1199.0,5995.0,UPI,Hyderabad
+ORD-500106,2026-12-13,CUST-5483,Ceramic Mug Set,Home & Kitchen,1,699.0,699.0,Cash,Lucknow
+ORD-500380,2026-04-19,CUST-6623,Table Lamp,Home & Kitchen,1,1099.0,1099.0,Cash,Kolkata
+ORD-500197,2026-06-18,,Ceramic Mug Set,Home & Kitchen,3,699.0,2097.0,Credit Card,Bengaluru
+ORD-500295,2026-05-12,CUST-6374,Bluetooth Speaker,Electronics,2,2499.0,4998.0,Credit Card,
+ORD-500193,2026-08-24,CUST-5071,Rain Jacket,Clothing,1,2299.0,2299.0,Cash,Lucknow
+ORD-500362,2026-09-26,CUST-6504,Non-Stick Pan,Home & Kitchen,5,1299.0,6495.0,UPI,Bengaluru
+ORD-500373,2026-06-15,CUST-5311,Almonds 500g,Groceries,1,549.0,549.0,Wallet,Bengaluru
+ORD-500042,2026-07-15,CUST-6543,Ceramic Mug Set,Home & Kitchen,2,699.0,1398.0,Credit Card,
+ORD-500163,2026-06-25,CUST-6782,Football,Sports,5,749.0,3745.0,Cash,Bengaluru
+ORD-500110,2026-03-02,CUST-5234,Badminton Racket,Sports,2,1399.0,2518.2,Debit Card,Lucknow
+ORD-500073,2026-07-10,CUST-6868,Rain Jacket,Clothing,0,2299.0,6897.0,Cash,Jaipur
+ORD-500296,2026-01-16,CUST-5325,Storage Box,Home & Kitchen,3,349.0,1047.0,Net Banking,Lucknow
+ORD-500133,2026-09-18,CUST-6630,Rain Jacket,Clothing,1,2299.0,,UPI,Jaipur
+ORD-500004,2026-12-15,CUST-6391,Running Shoes,Clothing,2,2999.0,5998.0,Credit Card,Ahmedabad
+ORD-500038,2026-08-12,CUST-5482,Bluetooth Speaker,Electronics,1,2499.0,2499.0,UPI,Pune
+ORD-500292,2026-01-10,CUST-5175,Table Lamp,Home & Kitchen,6,1099.0,6594.0,Debit Card,Ahmedabad
+ORD-500124,2026-08-04,CUST-5932,Basmati Rice 5kg,Groceries,4,,2596.0,Cash,Hyderabad
+ORD-500116,2026-08-12,CUST-6314,  Green Tea 100 Bags,Groceries,2,299.0,598.0,Credit Card,Mumbai
+ORD-500039,2026-01-29,CUST-5588,Badminton Racket,Sports,5,1399.0,6995.0,UPI,Ahmedabad
+ORD-500309,2026-01-11,CUST-6340,Yoga Mat,Sports & Outdoors,4,899.0,3596.0,UPI,Delhi
+ORD-500127,2026-04-30,CUST-5390,Laptop Stand,Electronics,5,1599.0,7995.0,Credit Card,Pune
+ORD-500006,2026-08-12,CUST-6613,Basmati Rice 5kg,Groceries,3,649.0,1947.0,UPI,Kolkata
+ORD-500109,2026-09-20,CUST-5015,Basmati Rice 5kg,Groceries,1,649.0,649.0,Credit Card,Chennai
+ORD-500342,2026-11-30,CUST-5270,Bluetooth Speaker,Electronics,1,2499.0,2499.0,UPI,Mumbai
+ORD-500335,2026-07-12,CUST-6650,Skipping Rope,Sports,1,199.0,199.0,Net Banking,Ahmedabad
+ORD-500200,not a date,CUST-6865,Denim Jeans,Clothing,2,1499.0,2998.0,UPI,Pune
+ORD-500252,2026-10-07,CUST-6997,Wireless Mouse,Electronics,6,799.0,4794.0,Credit Card,Jaipur
+ORD-500041,2026-03-02,CUST-6848,USB-C Charger,Electronics,1,1199.0,1199.0,UPI,Jaipur
+ORD-500322,2026-09-15,CUST-5496,USB-C Charger,Electronics,7,1199.0,8393.0,UPI,Chennai
+ORD-500246,2026-10-27,CUST-6872,Bluetooth Speaker,Electronics,2,2499.0,4998.0,Debit Card,Delhi
+ORD-500162,2026-09-28,CUST-5339,BLUETOOTH SPEAKER,Electronics,2,2499.0,4998.0,UPI,Kolkata
+ORD-500294,2026-06-09,CUST-6964,Wool Sweater,Clothing,4,1899.0,,Net Banking,Bengaluru
+ORD-500210,2026-08-04,CUST-5886,Skipping Rope,Sports & Outdoors,6,199.0,1194.0,Cash,Jaipur
+ORD-500366,2026-07-11,CUST-6753,Ceramic Mug Set,Home & Kitchen,5,699.0,3495.0,Debit Card,Bengaluru
+ORD-500126,2026-07-18,CUST-6563,Storage Box,Home & Kitchen,1,349.0,349.0,CASH,Pune
+ORD-500178,2026-06-06,CUST-6077,USB-C Charger,Electronics,3,1199.0,3597.0,DEBIT CARD,Bengaluru
+ORD-500034,2026-08-02,CUST-6780,Badminton Racket,Sports,1,1399.0,1399.0,Credit Card,Hyderabad
+ORD-500054,2026-05-01,CUST-5730,Rain Jacket,clothing,1,2299.0,2299.0,UPI,Chennai
+ORD-500358,,CUST-6870,Olive Oil 1L,Groceries,1,899.0,899.0,UPI,Pune
+ORD-500190,2026-05-11,CUST-6587,Table Lamp,Home & Kitchen,1,1099.0,1099.0,UPI,Mumbai
+ORD-500355,2026-04-01,CUST-6017,Noise Cancelling Headphones,Electronics,3,5999.0,17997.0,Net Banking,Lucknow
+ORD-500119,2026-02-10,CUST-5947,Cotton T-Shirt,Apparel,1,499.0,499.0,Debit Card,Ahmedabad
+ORD-500049,2026-09-26,CUST-5856,USB-C Charger,Electronics,3,1199.0,3597.0,Credit Card,Chennai
+ORD-500345,2026-06-23,CUST-6896,wool sweater,Clothing,1,1899.0,1899.0,UPI,Bengaluru
+ORD-500154,2026-04-22,CUST-6204,Storage Box,Home & Kitchen,2,349.0,698.0,Credit Card,Mumbai
+ORD-500024,2026-04-08,CUST-5771,Breakfast Cereal,Groceries,3,249.0,747.0,Debit Card,Delhi
+ORD-500167,2026-01-18,CUST-6929,Almonds 500g,Groceries,1,549.0,549.0,Credit Card,Lucknow

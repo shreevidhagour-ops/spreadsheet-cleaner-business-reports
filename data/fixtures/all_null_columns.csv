@@ -1,0 +1,13 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Total_Amount,Payment_Method,City
+ORD-900002,2025-06-02,,Green Tea 100 Bags,Groceries,2,299.0,598.0,,
+ORD-900003,2025-06-19,,Noise Cancelling Headphones,Electronics,1,5999.0,5999.0,,
+ORD-900001,2025-06-29,,Running Shoes,Clothing,1,2999.0,2999.0,,
+ORD-900012,2025-06-01,,Bluetooth Speaker,Electronics,1,2499.0,2499.0,,
+ORD-900005,2025-06-02,,Rain Jacket,Clothing,1,2299.0,2299.0,,
+ORD-900008,2025-06-13,,Green Tea 100 Bags,Groceries,1,299.0,299.0,,
+ORD-900016,2025-06-14,,Laptop Stand,Electronics,2,1599.0,3198.0,,
+ORD-900010,2025-06-26,,Yoga Mat,Sports,1,899.0,899.0,,
+ORD-900014,2025-06-22,,Noise Cancelling Headphones,Electronics,1,5999.0,5999.0,,
+ORD-900013,2025-06-01,,Yoga Mat,Sports,6,899.0,5394.0,,
+ORD-900015,2025-06-11,,Laptop Stand,Electronics,5,1599.0,7995.0,,
+ORD-900007,2025-06-05,,Badminton Racket,Sports,5,1399.0,6995.0,,

@@ -1,0 +1,301 @@
+Student_ID,Student_Name,Class,Subject,Attendance_Percentage,Total_Fee,Fee_Paid,Fee_Status,Admission_Date
+STU-1035,Gorzopa Wensapa,Grade 11,Science,83.2,60000,60000,Paid,2023-01-16
+STU-1147,Marzo Armar,Grade 6,English,88.1,42000,42000,Paid,2018-06-04
+STU-1253,Brenareth Lool,Grade 7,History,100.0,44000,11500,Partial,2022-05-07
+STU-1127,Ululve Torlo,Grade 12,Computer Science,68.4,64000,0,Unpaid,2022-08-22
+STU-1110,Theis Gorsa,Grade 8,History,84.5,46000,46000,Paid,2021-02-14
+STU-1192,Arve Ethzovin,Grade 11,Mathematics,71.4,60000,60000,Paid,2019-05-02
+STU-1079,Themivin Eltorpa,Grade 10,English,,54000,54000,Paid,2024-02-13
+STU-1220,Vintor Nythe,Grade 9,Geography,84.8,50000,15000,Partial,2023-07-05
+STU-1048,Maran Rizo,Grade 6,English,90.2,42000,42000,Fully Paid,2022-05-07
+STU-1200,Theri Olmaran,Grade 6,Science,80.2,42000,42000,Paid,2018-06-15
+STU-1093,Loellys Kari,Grade 9,Geography,81.8,50000,0,Unpaid,2021-11-19
+STU-1112,Marthe Thequawen,Grade 7,History,89.8,44000,44000,Paid,
+STU-1174,Fenlotor Gorbrenmar,Grade 9,Computer Science,79.4,50000,41000,Partial,2021-06-12
+STU-1178,Takithe Kiwensa,Grade 8,,93.0,46000,46000,Paid,2021-06-12
+STU-1157,Nyarve Gorra,Grade 12,History,86.9,64000,0,Unpaid,2021-01-21
+STU-1259,Raarul Gormar,Grade 8,History,85.9,46000,0,Unpaid,2025/00/15
+STU-1019,Eldorka Torar,Grade 6,English,68.4,42000,42000,Paid,2020-05-19
+STU-1042,Pator Torzo,Grade 7,Mathematics,84.2,44000,37500,Partial,2020-08-14
+STU-1186,Fengorka Quasafen,Grade 9,Computer Science,-17.9,50000,50000,Paid,2022-08-21
+STU-1185,Pator Taar,Grade 9,Mathematics,82.5,50000,0,Unpaid,2018-12-05
+STU-1055,Dorfenlo Zosany,Grade 11,English,79.1,60000,60000,Paid,2024-12-19
+STU-1207,Gornymar Torlori,Grade 6,Science,98.6,42000,0,Unpaid,2024-03-31
+STU-1248,Vinel Isar,Grade 9,English,92.3,50000,44000,Partial,2025-06-30
+STU-1033,Fentorqua Vinmar,Grade 9,Mathematics,,50000,34000,Partial,2022-04-23
+STU-1268,Ethvin Sathezo,Grade 7,Science,90.0,44000,27500,Partial,2020-04-06
+STU-1165,Iswen Pael,Grade 7,Computer Science,79.9,44000,32000,Partial,2018-09-22
+STU-1046,Wenmian Thewen,gRaDe 10,Geography,84.7,54000,54000,Paid,2021-03-16
+STU-1138,Thepa Anzo,Grade 12,Science,86.9,64000,19000,PARTIAL,2024-06-06
+STU-1241,Elrivin Mive,Grade 12,Mathematics,86.6,64000,64000,Paid,2019-10-12
+STU-1270,Kabrenel Torgor,Grade 12,English,89.0,64000,16000,Partial,2022-07-03
+STU-1173,Brenvin Zomifen,Grade 10,Mathematics,74.9,54000,-6500,Paid,2023-08-05
+STU-1058,Sarany Ellysve,Grade 10,Computer Science,78.5,54000,54000,Paid,2023-04-06
+STU-1152,Lysarve Quaki,Grade 11,Geography,86.7,60000,,Paid,2024-08-31
+STU-1160,Marbrenzo Elbrenzo,Grade 7,Computer Science,83.8,44000,44000,Fully Paid,2021-03-14
+STU-1105,Olelve Elfen,Grade 6,History,83.9,42000,42000,Paid,2023-05-09
+STU-1155,Armaran Torkibren,Grade 10,History,94.4,54000,21500,Partial,2023-12-03
+STU-1096,Kasany Papa,Grade 9,Mathematics,81.9,50000,50000,Paid,2022-05-14
+STU-1180,Kirata Olloar,Grade 7,Mathematics,84.6,44000,18500,PARTIAL,2021-09-25
+STU-1047,Rizo Kisa,Grade 6,History,71.2,42000,42000,Paid,2021-01-29
+STU-1082,Salopa Anve,Grade 7,Geography,96.1,44000,44000,Paid,2024-06-09
+STU-1179,Gorvin Dorethka,Grade 7,Geography,78.8,44000,44000,Paid,2023-05-02
+STU-1247,Quaeth Kave,Grade 12,Science,82.2,64000,0,Unpaid,2018-07-14
+STU-1069,Arul Sator,Grade 12,Geography,84.8,64000,0,unpaid,2019-04-26
+STU-1083,Riqua Olki,Grade 12,Computer Science,112.1,64000,34500,Partial,2024-08-17
+STU-1051,Torwen Ulvin,Grade 6,Geography,84.5,42000,42000,Paid,2024-10-30
+STU-1203,Artael Fenbren,Grade 6,English,-22.4,42000,36000,Partial,2022-08-10
+STU-1148,lOeLmAr KaTaNy,Grade 10,Science,79.8,54000,54000,Paid,2022-10-10
+STU-1215,Rarithe Lysel,Grade 7,English,100.0,44000,44000,Paid,2022-09-06
+STU-1077,Fensa Quarimi,Grade 10,Computer Science,91.0,54000,0,Unpaid,2020-02-25
+STU-1041,Ulvemar Brenolmar,Grade 9,Geography,88.1,50000,0,Unpaid,2020-01-31
+STU-1032,Anlota Kieth,Grade 9,Science,97.0,50000,29000,Partial,2023-03-19
+STU-1067,Kiis Anlysny,Grade 6,English,82.4,42000,14000,Partial,2025-02-30
+STU-1040,Mive Wenul,Grade 12,Computer Science,126.9,64000,64000,Paid,2023-01-24
+STU-1013,Paka Zomardor,Grade 12,History,74.1,64000,49500,Partial,2021-09-03
+STU-1263,Vesa Tabrenel,Grade 12,Computer Science,73.5,64000,64000,Paid,2024-06-29
+STU-1091,Gorka Torka,Grade 6,Geography,96.1,42000,42000,Paid,2019-07-17
+STU-1034,ETHVE GORAN,Grade 12,Computer Science,88.1,64000,64000,Paid,2019-04-25
+STU-1216,Rilysra Gorvinfen,Grade 10,Computer Science,83.7,54000,54000,Paid,2024-03-16
+STU-1114,Fenzo Riolan,Grade 11,Mathematics,87.0,60000,60000,Paid,2019-07-31
+STU-1209,Saramar Ethol,Grade 9,Science,87.5,50000,50000,Paid,2022-11-01
+STU-1245,Dorvin Olelol,Grade 9,English,77.6,50000,50000,Paid,2024-01-15
+STU-1133,Lysdorgor Elul,Grade 6,English,113.7,42000,42000,Paid,2020-07-15
+STU-1123,Olgor Quaelki,Grade 9,Science,85.5,50000,,Paid,2022-02-10
+STU-1206,Lysar Tany,Grade 8,History,90.5,46000,0,Unpaid,2019-02-18
+STU-1223,Torzowen Ulve,Grade 11,Geography,83.5,60000,60000,Paid,2021-10-07
+STU-1027,Ulpa Dorol,Grade 12,Science,85.0,64000,25000,Partial,2024-04-14
+STU-1006,Raki Sais,Grade 11,Mathematics,97.7,60000,0,Due,2020-06-30
+STU-1074,,Grade 8,Science,72.5,46000,24500,Partial,2023-06-18
+STU-1176,Ethka Olelmar,Grade 8,Mathematics,88.2,46000,39000,Part Paid,2021-11-23
+STU-1265,Rira Olulan,Grade 12,History,78.9,64000,64000,Paid,2018-04-09
+STU-1233,Nyis Ulmi,Grade 11,Computer Science,89.0,60000,0,Unpaid,2025-07-23
+STU-1119,Vekiul Panywen,Grade 8,Computer Science,80.6,46000,14500,Partial,2024-02-09
+STU-1028,Milo Quaoleth,Grade 9,Geography,79.8,50000,23000,Partial,2018-07-09
+STU-1013,Paka Zomardor,Grade 12,Science,93.6,64000,49500,Partial,2021-09-03
+STU-1016,Quara Wenka,Grade 11,Mathematics,81.0,60000,0,Unpaid,2020-05-02
+STU-1131,Velystor Miolsa,Grade 8,Science,81.6,46000,25500,Partial,2024-01-09
+STU-1271,Lyska Lopa,Grade 7,History,77.9,44000,26500,Partial,2018-05-21
+STU-1237,Zori Kabren,Grade 11,History,83.1,60000,-9500,Paid,2021-12-26
+STU-1005,Rais Thesa,Grade 10,Computer Science,83.6,54000,54000,Paid,2023-11-22
+STU-1111,Marny Rifenzo,Grade 7,English,76.7,44000,44000,Paid,2024-09-29
+STU-1120,Ulny Pagortor,Grade 10,English,86.9,54000,54000,Paid,2019-06-17
+STU-1184,Anan Kidorki,Grade 12,English,88.2,64000,24000,Partial,2019-06-30
+STU-1003,,Grade 10,Mathematics,76.0,54000,54000,Paid,2018-09-25
+STU-1065,Torvin Patorzo,gRaDe 12,Computer Science,70.3,64000,27500,Partial,2022-07-17
+STU-1072,Brenfenfen Fensari,Grade 7,Mathematics,100.0,44000,44000,Paid,2020-03-22
+STU-1206,Lysar Tany,Grade 8,History,90.5,46000,0,Unpaid,2019-02-18
+STU-1278,Angor Quapa,Grade 9,Science,83.2,50000,50000,Paid,2019-05-30
+STU-1238,Kiis Dormar,Grade 8,Mathematics,93.8,46000,46000,Paid,2023-10-20
+STU-1094,Isqualo Vinvelo,Grade 6,Science,78.0,42000,0,Not Paid,2020-04-23
+STU-1153,Kaeth Kiki,Grade 9,Science,72.9,50000,22500,Partial,2023-05-28
+STU-1179,Gorvin Dorethka,Grade 7,Science,57.8,44000,44000,Paid,2023-05-02
+STU-1087,Ismarel Zoqua,Grade 12,Geography,-18.3,64000,32500,Partial,2020-12-10
+STU-1015,Lori Anraul,Grade 9,Computer Science,76.6,50000,29000,Partial,2024-04-18
+STU-1161,Thethe Brenra,Grade 9,Mathematics,64.7,50000,36500,Partial,
+STU-1149,Vinthe Fenul,Grade 9,Geography,82.9,50000,26500,Partial,2020-06-09
+STU-1008,Ethki Olraol,Grade 7,,86.3,44000,44000,Paid,2021-10-16
+STU-1106,Eldorgor Nyka,Grade 6,Mathematics,78.9,42000,42000,Fully Paid,2024-02-22
+STU-1214,Fendorar Brenny,Grade 10,History,92.2,54000,54000,Paid,2024-11-13
+STU-1068,Fenlogor Arwen,Grade 7,eNgLiSh,87.0,44000,0,Unpaid,2018-05-15
+STU-1002,Quaullys Wenthe,Grade 10,Computer Science,82.6,54000,17000,Partial,2024-08-25
+STU-1011,Mizobren Ethtais,Grade 7,History,92.9,44000,44000,Paid,2020-06-02
+STU-1170,Vintor Brenzozo,Grade 12,History,97.8,64000,31000,Partial,2021-04-12
+STU-1249,Wennyel Rieth,Grade 6,Geography,79.9,42000,29000,Partial,2024-05-22
+STU-1102,Torol Vinsa,Grade 8,English,84.7,46000,46000,Paid,2024-01-11
+STU-1049,Arquari Kilysol,Grade 9,History,76.3,50000,50000,Paid,2023-12-10
+STU-1130,Milys Brenwenol,Grade 9,Geography,104.3,50000,33000,Partial,2021-05-14
+STU-1239,Islys Dorbrenlo,GRADE 11,Geography,77.7,60000,60000,Paid,2019-10-15
+STU-1183,dorsaol misaan,Grade 12,History,93.6,64000,46000,Partial,2020-09-17
+STU-1154,Kithe Olmar,Grade 12,Mathematics,89.3,64000,39000,Partial,2020-07-21
+STU-1151,Tari Nyrapa,Grade 11,History,88.4,60000,60000,Paid,2022-06-17
+STU-1158,Kiel Pamar,Grade 9,History,72.5,50000,11000,Partial,2019-12-23
+STU-1243,Quazori Doriski,Grade 12,Computer Science,90.4,64000,18500,Partial,2021-03-13
+STU-1137,Thetheka Isdor,Grade 8,English,75.4,46000,,Paid,2018-05-20
+STU-1235,Kiisvin Gorfenel,Grade 10,Science,81.2,54000,54000,Paid,2020-07-17
+STU-1240,Brengorka Quami,Grade 11,Geography,78.2,60000,0,Unpaid,2025/00/15
+STU-1109,lYsEtH tHeBrEn,Grade 10,Mathematics,79.1,54000,11500,Partial,2025-05-26
+STU-1252,Marzoqua Isul,Grade 7,Mathematics,100.0,44000,12000,Partial,2024-10-13
+STU-1141,Palys Miri,Grade 6,Geography,81.5,42000,15000,Partial,2019-07-19
+STU-1059,Kiolny Veol,Grade 9,Science,79.2,50000,0,Unpaid,2019-06-20
+STU-1020,Veul Talois,Grade 9,History,78.4,50000,50000,Paid,2020-02-26
+STU-1167,Ulwenqua Tormarra,Grade 6,Mathematics,82.0,42000,42000,Complete,2019-12-12
+STU-1190,Taethve Torlysdor,GRADE 8,English,84.6,46000,46000,Paid,2021-08-19
+STU-1221,Dormarqua Fenzota,Grade 9,English,96.8,50000,50000,Paid,2019-03-23
+STU-1012,Elthe Marveis,grade 12,Geography,75.0,64000,40500,Partial,2024-01-19
+STU-1081,Torbrenar Wensa,Grade 9,History,82.2,50000,0,Unpaid,2024-12-08
+STU-1129,Gormarfen Ethveri,Grade 9,Geography,86.2,50000,50000,Paid,2021-12-18
+STU-1050,Elgormar Miolpa,Grade 6,Science,,42000,42000,Paid,2020-02-08
+STU-1080,Anquaeth Sanytor,Grade 7,Science,73.9,44000,14000,Partial,2020-12-23
+STU-1182,Gorulol Quakavin,Grade 6,History,89.7,42000,42000,Paid,2023-07-28
+STU-1007,Tave Isveri,Grade 11,History,79.8,60000,60000,Paid,2021-08-25
+STU-1060,Elribren Brenbren,Grade 9,English,89.7,50000,50000,Paid,
+STU-1218,,Grade 8,History,86.6,46000,46000,Paid,2023-11-04
+STU-1126,Islys Kador,Grade 10,History,82.6,54000,54000,Paid,2024-10-19
+STU-1095,Lysmiel Lysan,Grade 7,Computer Science,69.8,44000,44000,Paid,2019-12-10
+STU-1219,Nygorfen Isgor,Grade 12,Science,95.7,64000,64000,Paid,2018-10-20
+STU-1162,Torel Uldor,Grade 7,English,88.0,44000,44000,Paid,2021-07-05
+STU-1085,Paaneth Vinarfen,Grade 7,Science,76.4,44000,32000,Partial,2021-12-05
+STU-1132,Riul Zotorvin,Grade 7,Mathematics,82.0,44000,44000,Paid,2020-11-23
+STU-1111,Marny Rifenzo,Grade 7,English,76.7,44000,44000,Paid,2024-09-29
+STU-1026,Breneth Rabrenzo,grade 7,Science,72.8,44000,44000,Paid,2025-03-06
+STU-1073,Tami Lonyan,Grade 11,SCIENCE,76.7,60000,60000,Paid,2023-09-08
+STU-1230,Tanyra Kisaan,Grade 6,Computer Science,79.7,42000,42000,Paid,2021-04-27
+STU-1169,Anelki Armieth,Grade 8,Computer Science,99.0,-46000,46000,Paid,2021-11-10
+STU-1052,Gorisel Fenkael,Grade 9,English,93.8,50000,13500,Partial,2019-09-16
+STU-1264,Zotorzo Quabren,Grade 10,Geography,90.3,54000,54000,Paid,2022-08-12
+STU-1217,,Grade 12,History,84.6,64000,0,Unpaid,2020-11-11
+STU-1092,Wenve Vequa,Grade 11,Computer Science,91.6,60000,43500,Partial,
+STU-1022,Pawen Para,Grade 8,Science,76.8,46000,0,Unpaid,2024-09-05
+STU-1274,aris elve,Grade 12,Science,94.1,64000,64000,Paid,2024-04-12
+STU-1134,Wensaar Quabren,Grade 8,Computer Science,82.8,46000,0,Unpaid,2019-04-14
+STU-1171,Saethra Dormi,Grade 12,Mathematics,70.1,64000,64000,Paid,2025-02-27
+STU-1014,Nyiska Taraul,Grade 6,Mathematics,87.7,42000,12500,Partial,2022-07-12
+STU-1188,Satapa Rimarwen,Grade 9,Geography,71.9,50000,,Unpaid,2020-11-15
+STU-1024,Lysmimar Lolysan,Grade 7,Science,84.6,44000,44000,Paid,2023-08-09
+STU-1228,Gorve Kiriol,Grade 12,Geography,77.7,64000,34000,Partial,2021-08-18
+STU-1242,Wendoran Wenolwen,Grade 6,Science,79.4,42000,42000,Paid,2025-03-17
+STU-1267,Ethethwen Gorfen,Grade 6,History,86.7,42000,35500,Partial,2024-01-05
+STU-1041,Ulvemar Brenolmar,Grade 9,Computer Science,76.3,50000,0,Unpaid,2020-01-31
+STU-1210,Lomi Torrivin,Grade 12,English,87.4,64000,64000,Paid,2020-02-15
+STU-1140,Gorbren Lysny,Grade 7,English,83.9,44000,10500,Partial,2024-10-04
+STU-1104,Ethfen Thear,Grade 10,Computer Science,99.9,54000,22500,Partial,2024-06-28
+STU-1097,Themi Dorlys,Grade 11,Computer Science,84.8,60000,17000,Partial,2019-06-08
+STU-1029,Rieth Arbrenwen,Grade 9,English,77.2,50000,,Paid,2020-01-16
+STU-1277,Lomi Dorethta,Grade 12,Geography,-9.2,64000,46000,Partial,2023-03-09
+STU-1171,Saethra Dormi,Grade 12,History,84.2,64000,64000,Paid,2025-02-27
+STU-1064,Tormar Elqua,Grade 7,,75.3,44000,44000,Paid,2023-09-22
+STU-1075,Isbrenul Raisri,Grade 9,English,76.9,50000,42500,Partial,2019-04-24
+STU-1044,Lysnytor Lyskabren,Grade 7,Science,92.7,44000,44000,Paid,2023-04-29
+STU-1036,Dorol Arul,Grade 11,Science,79.0,60000,60000,Paid,2022-08-11
+STU-1101,Saki Kakika,Grade 10,Computer Science,84.5,-54000,54000,Paid,2018-09-19
+STU-1195,Sazo Brenthe,Grade 11,Geography,78.1,60000,0,Unpaid,2018-07-29
+STU-1023,Ullysar Zokitor,Grade 8,English,74.7,46000,33000,Partial,2024-06-29
+STU-1125,Brenvepa Mizo,Grade 9,Geography,80.1,50000,50000,Paid,2025-06-08
+STU-1212,Marve Miethra,Grade 8,English,80.7,46000,46000,Fully Paid,2018-12-09
+STU-1135,Savin Olny,Grade 11,COMPUTER SCIENCE,80.6,60000,60000,Paid,2024-05-05
+STU-1164,Kisael Thefen,Grade 12,Science,74.6,64000,31000,Partial,2023-10-03
+STU-1257,Marmi Margor,Grade 6,Mathematics,84.0,-42000,36000,Partial,2019-12-18
+STU-1280,Dorsa Ultorgor,Grade 12,Computer Science,72.2,64000,64000,Paid,2023-04-14
+STU-1113,Lowenol Pami,Grade 8,GEOGRAPHY,84.2,46000,46000,Paid,2022-11-23
+STU-1090,Olarel Riulis,Grade 10,Mathematics,77.2,54000,48000,Partial,2024-07-17
+STU-1077,Fensa Quarimi,Grade 10,Computer Science,91.0,54000,0,Unpaid,2020-02-25
+STU-1129,Gormarfen Ethveri,Grade 9,Geography,86.2,50000,50000,Paid,2021-12-18
+STU-1076,fenzofen olulqua,Grade 6,History,74.3,42000,42000,Paid,2020-08-18
+STU-1243,Quazori Doriski,Grade 12,Science,83.6,64000,18500,Partial,2021-03-13
+STU-1036,Dorol Arul,Grade 11,Science,79.0,60000,60000,Paid,2022-08-11
+STU-1236,Isullys Mareth,Grade 6,Science,93.2,42000,0,Unpaid,2025/00/15
+STU-1196,Nyzo Torol,Grade 8,English,67.0,46000,46000,Paid,2021-09-10
+STU-1145,Zoki Elethol,Grade 9,Computer Science,86.9,50000,14500,Partial,2025-03-08
+STU-1122,Ethki Wenrari,Grade 10,History,74.1,54000,28000,Partial,2019-04-13
+STU-1124,Quapazo Fenan,Grade 10,Science,74.3,54000,54000,Paid,2020-12-23
+STU-1078,Markaul Olkilys,Grade 11,Mathematics,91.6,60000,15000,Partial,2019-02-01
+STU-1244,Vinlolo Markaqua,Grade 10,Science,87.1,54000,54000,paid,2022-12-14
+STU-1255,Arlys Fenel,Grade 12,Computer Science,86.8,64000,64000,Paid,2020-11-20
+STU-1197,Ethgorve Zoanpa,Grade 11,Computer Science,82.3,60000,37500,Partial,2024-11-08
+STU-1116,lOtAuL eLfEn,Grade 8,Geography,79.2,46000,46000,Paid,2024-01-19
+STU-1098,Elriki Paisve,Grade 9,History,84.3,50000,50000,Paid,2023-12-25
+STU-1250,Vinve Pazotor,Grade 11,ENGLISH,81.5,60000,17500,Partial,2020-06-30
+STU-1261,Nythe Quaul,Grade 8,Geography,78.4,46000,46000,Paid,2020-08-14
+STU-1027,Ulpa Dorol,Grade 12,Geography,93.5,64000,25000,Partial,2024-04-14
+STU-1089,Iska Rata,Grade 10,Mathematics,72.9,54000,24000,Partial,2021-07-06
+STU-1202,Ellysis Wenloeth,Grade 12,Geography,,64000,64000,Paid,2019-11-24
+STU-1276,Rari Wenthe,Grade 9,Computer Science,79.1,50000,29500,Partial,2019-03-12
+STU-1198,Olvin Elta,Grade 6,Science,92.2,42000,42000,paid,2021-09-17
+STU-1159,Lysmardor Brenan,Grade 7,History,92.5,44000,19000,Partial,
+STU-1084,Anlysny Fenmar,Grade 12,History,89.2,64000,36500,Partial,2023-09-04
+STU-1256,Wenpara Veelsa,Grade 8,English,97.3,46000,46000,Complete,2020-02-15
+STU-1279,Ragor Pabrenny,Grade 12,Geography,90.6,64000,43000,Partial,2020-07-18
+STU-1088,Elanlys Lozobren,Grade 11,Mathematics,82.7,60000,18000,Partial,2022-11-06
+STU-1115,Paar Lora,Grade 8,Geography,83.5,46000,46000,Paid,2024-10-30
+STU-1080,Anquaeth Sanytor,Grade 7,Mathematics,59.7,44000,14000,Partial,2020-12-23
+STU-1086,Lotor Brenvin,Grade 9,Science,93.3,50000,50000,Paid,2021-05-14
+STU-1254,Ulanki Vinrigor,Grade 7,English,85.5,44000,19000,Partial,2021-06-04
+STU-1213,Saol Dordor,grade 6,Geography,84.7,42000,42000,Paid,2019-05-28
+STU-1146,Ulve Qualofen,Grade 12,Mathematics,87.3,64000,64000,Paid,2023-02-03
+STU-1056,Loka Vetorvin,Grade 12,Mathematics,76.0,64000,20500,Partial,2019-07-15
+STU-1222,Tanyki Vinritor,Grade 11,Science,77.3,60000,60000,Paid,2022-12-20
+STU-1224,Lyselta Loar,Grade 12,History,83.4,64000,64000,Paid,2022-11-18
+STU-1018,Quavefen Lysnyel,Grade 11,Mathematics,84.6,60000,60000,Paid,2023-01-20
+STU-1260,Ralo Kaan,Grade 8,Mathematics,88.6,46000,10500,Partial,2025-06-07
+STU-1273,Tormipa Fentorra,Grade 7,History,76.8,44000,0,Unpaid,2018-10-04
+STU-1258,Miquaul Tathelys,Grade 7,Computer Science,77.2,44000,44000,Paid,2019-02-23
+STU-1232,Kizo Ulki,Grade 11,English,93.3,60000,60000,Paid,2024-09-11
+STU-1019,Eldorka Torar,Grade 6,Science,80.7,42000,42000,Paid,2020-05-19
+STU-1199,Arqua Lowenel,Grade 12,English,88.0,64000,64000,Paid,2021-01-19
+STU-1066,Ulsa Nylys,Grade 6,Geography,99.9,42000,42000,Paid,2021-05-09
+STU-1128,Thekive Olbren,Grade 7,Geography,85.7,44000,44000,Paid,2023-11-11
+STU-1143,Torfen Zoquabren,Grade 6,English,71.7,42000,42000,Paid,2020-02-19
+STU-1226,Anvin Kaul,Grade 7,gEoGrApHy,93.4,44000,44000,Paid,2019-01-07
+STU-1070,Arethta Rapa,Grade 10,Geography,86.3,54000,54000,Paid,2019-02-28
+STU-1037,Fenmi Uleth,Grade 10,geography,89.7,54000,32000,Partial,2024-09-13
+STU-1010,Ethkithe Anmar,Grade 8,,81.9,46000,0,Unpaid,2023-09-08
+STU-1163,Thedorqua Martael,Grade 11,Computer Science,73.1,60000,22500,Partial,2019-02-22
+STU-1227,Arel Lolys,Grade 8,History,72.9,46000,46000,Paid,2023-11-11
+STU-1208,Taqua Marollo,Grade 9,English,94.1,50000,0,Unpaid,2019-06-08
+STU-1001,Wennyta Fenkisa,Grade 12,,81.9,64000,35000,Partial,2025-01-08
+STU-1201,Gorbrenbren Anan,Grade 8,English,84.9,46000,46000,Paid,2025-01-15
+STU-1100,Lysfen Rivemi,Grade 12,Mathematics,76.0,64000,0,Unpaid,2023-10-01
+STU-1234,Quaqua Thevinra,Grade 11,Computer Science,88.9,60000,0,Unpaid,2021-03-10
+STU-1194,Brenwenny Vinlovin,Grade 6,English,80.2,42000,42000,Paid,2022-08-09
+STU-1205,Mardorgor Dorlys,Grade 11,Mathematics,89.3,60000,60000,Paid,2022-04-06
+STU-1136,Sawenthe Markimar,Grade 6,Geography,85.7,42000,13500,Partial,2024-01-23
+STU-1053,Ulmardor Nyrapa,Grade 12,Science,,64000,64000,Paid,2021-10-05
+STU-1103,NYLYS MIULIS,Grade 10,Science,95.3,54000,54000,Paid,2021-09-12
+STU-1004,Ethkisa Marsais,Grade 12,Science,100.0,64000,0,Unpaid,TBD
+STU-1025,Argor Wenar,Grade 11,Computer Science,92.1,60000,29000,Partial,2020-03-24
+STU-1071,Rithe Kabrenan,Grade 12,English,85.4,64000,64000,Paid,2023-10-12
+STU-1204,Dorkasa Gordor,Grade 10,English,84.0,54000,54000,Paid,2021-05-18
+STU-1054,Veelfen Ritheki,Grade 9,History,76.3,50000,18500,Partial,2020-07-07
+STU-1181,,Grade 10,Geography,90.8,54000,0,Unpaid,2022-11-04
+STU-1269,Tordorlo Raethmar,Grade 6,English,82.3,42000,42000,Paid,2023-02-22
+STU-1272,Isbrenri Ethlys,Grade 9,Science,82.1,50000,26000,Partial,2019-03-08
+STU-1267,Ethethwen Gorfen,Grade 6,History,86.7,42000,35500,Partial,2024-01-05
+STU-1117,Thelyslys Zozomar,Grade 10,Mathematics,77.4,54000,54000,Paid,2021-07-04
+STU-1168,Marki Nyvepa,Grade 7,Science,87.2,44000,44000,Paid,2024-11-17
+STU-1030,Raka Torisfen,Grade 9,English,91.8,50000,-9000,Unpaid,2019-02-20
+STU-1021,Goran Loolar,Grade 11,Mathematics,82.6,60000,60000,Paid,2021-10-30
+STU-1082,Salopa Anve,Grade 7,Geography,96.1,44000,44000,Paid,2024-06-09
+STU-1191,Migorbren Marelvin,Grade 9,Computer Science,87.5,50000,15000,Partial,2022-11-25
+STU-1009,Olel Anol,Grade 6,Science,71.6,42000,42000,Paid,2023-10-06
+STU-1156,Andorny Arvinki,grade 12,Mathematics,93.1,64000,0,Unpaid,2020-01-04
+STU-1045,safen arsa,Grade 12,Mathematics,77.7,64000,0,Unpaid,2022-11-27
+STU-1166,Fenar Ranyzo,Grade 9,Mathematics,,50000,50000,Paid,2022-05-15
+STU-1272,Isbrenri Ethlys,Grade 9,Science,82.1,50000,26000,Partial,2019-03-08
+STU-1121,Wenlo Ulny,Grade 9,Science,85.0,50000,50000,Paid,2020-05-02
+STU-1150,vinbren kidorzo,Grade 6,Geography,90.1,42000,0,Unpaid,2023-08-08
+STU-1201,Gorbrenbren Anan,Grade 8,History,97.4,46000,46000,Paid,2025-01-15
+STU-1062,Zois Wenmi,Grade 9,Mathematics,88.5,50000,42000,Partial,2024-09-18
+STU-1193,Eththegor Arvinzo,Grade 6,Science,82.1,42000,21500,Partial,2024-02-04
+STU-1172,Saeth Quamika,Grade 10,Mathematics,83.1,54000,54000,PAID,2021-08-09
+STU-1031,Marnyol Arbren,Grade 10,Science,65.1,54000,54000,Paid,2020-06-21
+STU-1061,Papaul Paar,Grade 7,Science,79.0,44000,35000,Partial,2023-11-08
+STU-1144,Kilyseth Quaul,Grade 8,,88.7,46000,46000,Paid,2025-02-05
+STU-1275,Torlo Zoan,Grade 7,Computer Science,84.8,44000,-7000,Paid,2023-08-22
+STU-1225,Fensa Ralo,Grade 12,ENGLISH,91.3,64000,44500,Partial,2020-03-04
+STU-1038,Nylyslys Wenanqua,Grade 10,History,83.8,54000,15000,Partially Paid,2020-07-12
+STU-1063,Kazosa Saeth,Grade 8,Computer Science,77.2,46000,10500,Partial,2020-06-27
+STU-1187,Vinbren Brenoldor,Grade 11,Geography,77.0,60000,60000,Paid,2019-09-21
+STU-1108,Qualysel Tabren,Grade 8,English,80.1,46000,34500,Partial,2019-01-18
+STU-1175,Mipafen Ulmiis,Grade 6,Geography,88.4,42000,42000,Fully Paid,2022-05-20
+STU-1262,Mithe Thebren,Grade 12,History,71.8,64000,0,Unpaid,2019-10-24
+STU-1039,Lystor Olbren,Grade 8,Mathematics,89.8,46000,35500,Partial,2024-09-12
+STU-1246,Zomi Ridor,Grade 11,Geography,85.6,-60000,60000,Paid,2022-10-14
+STU-1139,Tavinvin Elisgor,Grade 12,Geography,86.1,64000,25500,Partial,2019-12-30
+STU-1062,Zois Wenmi,Grade 9,Mathematics,88.5,50000,42000,Partial,2024-09-18
+STU-1229,Brenlys Isnyol,Grade 8,English,87.7,46000,0,Unpaid,2019-02-22
+STU-1211,Ulmar Ellowen,Grade 10,Mathematics,91.3,54000,54000,Paid,2023-03-13
+STU-1266,Zois Gorol,Grade 8,Science,83.9,46000,0,Unpaid,2020-02-04
+STU-1142,Vinulmar Torista,Grade 10,Science,89.4,54000,54000,Paid,2019-05-30
+STU-1043,Marta Saeth,Grade 11,Computer Science,85.4,60000,0,Unpaid,2025-13-01
+STU-1025,Argor Wenar,Grade 11,Computer Science,92.1,60000,29000,Partial,2020-03-24
+STU-1231,Vequasa Vinbrenel,Grade 10,History,72.8,54000,54000,Paid,2018-05-08
+STU-1107,Gorloel Anvevin,Grade 10,Science,84.5,54000,54000,Paid,2023-01-10
+STU-1031,Marnyol Arbren,Grade 10,Computer Science,80.9,54000,54000,Paid,2020-06-21
+STU-1099,Quaelis Lovin,Grade 10,Geography,129.8,54000,41500,Partial,2021-01-14
+STU-1118,Zoki Tordoris,Grade 12,Geography,83.1,64000,52000,partial,2021-04-27
+STU-1057,Talysmar Fenmimi,Grade 11,Science,88.0,60000,60000,Paid,2019-03-08
+STU-1017,Vinny Wenthe,Grade 6,English,81.3,42000,42000,Paid,2018-07-04
+STU-1189,Ulvin Pari,Grade 9,Geography,89.6,50000,50000,Paid,2023-12-27
+STU-1251,Mitasa Kiulmi,Grade 7,Geography,94.7,44000,36500,Partial,2025-07-05
+STU-1177,Elolmar Mian,Grade 12,English,85.9,64000,0,Unpaid,2022-01-26

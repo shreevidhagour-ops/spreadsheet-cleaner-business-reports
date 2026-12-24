@@ -1,0 +1,21 @@
+Order_ID,Customer_ID,Product,Category,Unit_Price,Payment_Method,City
+ORD-900002,CUST-9080,Green Tea 100 Bags,Groceries,299.0,Credit Card,Pune
+ORD-900003,CUST-9055,Noise Cancelling Headphones,Electronics,5999.0,Net Banking,Pune
+ORD-900001,CUST-9076,Running Shoes,Clothing,2999.0,Credit Card,Hyderabad
+ORD-900012,CUST-9043,Bluetooth Speaker,Electronics,2499.0,Credit Card,Chennai
+ORD-900005,CUST-9029,Rain Jacket,Clothing,2299.0,Credit Card,Pune
+ORD-900008,CUST-9056,Green Tea 100 Bags,Groceries,299.0,UPI,Lucknow
+ORD-900016,CUST-9070,Laptop Stand,Electronics,1599.0,Debit Card,Pune
+ORD-900010,CUST-9026,Yoga Mat,Sports,899.0,Cash,Mumbai
+ORD-900014,CUST-9013,Noise Cancelling Headphones,Electronics,5999.0,Credit Card,Pune
+ORD-900013,CUST-9029,Yoga Mat,Sports,899.0,Credit Card,Kolkata
+ORD-900015,CUST-9064,Laptop Stand,Electronics,1599.0,Credit Card,Delhi
+ORD-900007,CUST-9077,Badminton Racket,Sports,1399.0,Credit Card,Lucknow
+ORD-900004,CUST-9037,Wool Sweater,Clothing,1899.0,Debit Card,Hyderabad
+ORD-900017,CUST-9033,Badminton Racket,Sports,1399.0,Credit Card,Mumbai
+ORD-900020,CUST-9027,USB-C Charger,Electronics,1199.0,Debit Card,Bengaluru
+ORD-900011,CUST-9019,USB-C Charger,Electronics,1199.0,UPI,Chennai
+ORD-900006,CUST-9040,Cotton T-Shirt,Clothing,499.0,UPI,Hyderabad
+ORD-900019,CUST-9040,Denim Jeans,Clothing,1499.0,Credit Card,Mumbai
+ORD-900018,CUST-9010,Running Shoes,Clothing,2999.0,Debit Card,Mumbai
+ORD-900009,CUST-9018,Dumbbell Pair 5kg,Sports,1799.0,Credit Card,Pune

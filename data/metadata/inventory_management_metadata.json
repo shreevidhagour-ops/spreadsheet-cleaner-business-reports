@@ -1,0 +1,235 @@
+{
+  "dataset": "inventory_management",
+  "role": "demo",
+  "description": "Warehouse stock, costs, prices and suppliers.",
+  "generator_version": "1.0.0",
+  "seed": 99,
+  "generation_plan": {
+    "base_rows": 480,
+    "exact_duplicates": 10,
+    "conflicting_duplicates": 10,
+    "anomalies": {
+      "missing": {
+        "Product_Name": 5,
+        "Category": 6,
+        "Stock_Quantity": 4,
+        "Unit_Cost": 5,
+        "Supplier": 8,
+        "Reorder_Level": 6
+      },
+      "invalid": {
+        "Stock_Quantity.negative": 10,
+        "Unit_Cost.non_positive": 6,
+        "Selling_Price.non_positive": 5,
+        "Selling_Price.non_numeric": 6,
+        "Category.non_canonical": 25
+      },
+      "whitespace": {
+        "Product_Name": 10,
+        "Supplier": 8
+      },
+      "capitalization": {
+        "Product_Name": 10,
+        "Supplier": 8
+      }
+    }
+  },
+  "files": {
+    "csv": "data/demo/inventory_management.csv",
+    "xlsx": "data/demo/inventory_management.xlsx"
+  },
+  "csv_sha256": "56c0f23aa1ea34a4144c05233680a40463fee2a3bf5818f0f98f2616cb018095",
+  "original_row_count": 500,
+  "column_count": 8,
+  "columns": [
+    "Product_ID",
+    "Product_Name",
+    "Category",
+    "Stock_Quantity",
+    "Unit_Cost",
+    "Selling_Price",
+    "Supplier",
+    "Reorder_Level"
+  ],
+  "duplicate_row_count": 10,
+  "duplicate_id_column": "Product_ID",
+  "duplicate_id_count": 20,
+  "missing_values_per_column": {
+    "Product_ID": 0,
+    "Product_Name": 5,
+    "Category": 6,
+    "Stock_Quantity": 4,
+    "Unit_Cost": 5,
+    "Selling_Price": 0,
+    "Supplier": 8,
+    "Reorder_Level": 6
+  },
+  "invalid_values_per_column": {
+    "Stock_Quantity": {
+      "non_numeric": 0,
+      "negative": 10
+    },
+    "Unit_Cost": {
+      "non_numeric": 0,
+      "non_positive": 6
+    },
+    "Selling_Price": {
+      "non_numeric": 6,
+      "non_positive": 5,
+      "below_unit_cost": 0
+    },
+    "Reorder_Level": {
+      "non_numeric": 0,
+      "negative": 0
+    },
+    "Category": {
+      "non_canonical": 25
+    }
+  },
+  "formatting_issues_per_column": {
+    "Product_ID": {
+      "leading_trailing_whitespace": 0
+    },
+    "Product_Name": {
+      "leading_trailing_whitespace": 10,
+      "inconsistent_capitalization": 10
+    },
+    "Category": {
+      "leading_trailing_whitespace": 0
+    },
+    "Supplier": {
+      "leading_trailing_whitespace": 8,
+      "inconsistent_capitalization": 8
+    }
+  },
+  "injected_anomalies": {
+    "duplicate_row_count": 10,
+    "duplicate_id_count": 20,
+    "missing_values_per_column": {
+      "Product_Name": 5,
+      "Category": 6,
+      "Stock_Quantity": 4,
+      "Unit_Cost": 5,
+      "Supplier": 8,
+      "Reorder_Level": 6
+    },
+    "invalid_values_per_column": {
+      "Stock_Quantity": {
+        "negative": 10
+      },
+      "Unit_Cost": {
+        "non_positive": 6
+      },
+      "Selling_Price": {
+        "non_positive": 5,
+        "non_numeric": 6
+      },
+      "Category": {
+        "non_canonical": 25
+      }
+    },
+    "formatting_issues_per_column": {
+      "Product_Name": {
+        "leading_trailing_whitespace": 10,
+        "inconsistent_capitalization": 10
+      },
+      "Supplier": {
+        "leading_trailing_whitespace": 8,
+        "inconsistent_capitalization": 8
+      }
+    }
+  },
+  "cleaning_assumptions": [
+    "Text cells are stripped of leading/trailing whitespace.",
+    "Product_Name and Supplier are mapped case-insensitively to their canonical spelling.",
+    "Category spellings (case variants and synonyms such as 'Stationary', 'Office Supplies', 'HW', 'Cleaning') are mapped to the five canonical categories.",
+    "Exact duplicate rows are removed, then remaining rows that repeat a Product_ID are removed (first occurrence kept).",
+    "Rows with a missing Product_Name are removed.",
+    "Rows whose Unit_Cost or Selling_Price is missing, non-numeric, zero or negative are removed.",
+    "Rows whose Stock_Quantity is missing, non-numeric or negative are removed (zero is valid).",
+    "Missing Category and Supplier are filled with 'Unknown'; missing Reorder_Level is kept and such rows are excluded from reorder checks.",
+    "Inventory value = Stock_Quantity x Unit_Cost; margin % = (Selling_Price - Unit_Cost) / Selling_Price x 100."
+  ],
+  "cleaning_steps": [
+    {
+      "step": "normalise_text",
+      "rows_before": 500,
+      "rows_after": 500,
+      "rows_removed": 0
+    },
+    {
+      "step": "remove_exact_duplicates",
+      "rows_before": 500,
+      "rows_after": 490,
+      "rows_removed": 10
+    },
+    {
+      "step": "remove_duplicate_product_ids",
+      "rows_before": 490,
+      "rows_after": 480,
+      "rows_removed": 10
+    },
+    {
+      "step": "remove_missing_product_name",
+      "rows_before": 480,
+      "rows_after": 475,
+      "rows_removed": 5
+    },
+    {
+      "step": "remove_missing_or_invalid_prices",
+      "rows_before": 475,
+      "rows_after": 453,
+      "rows_removed": 22
+    },
+    {
+      "step": "remove_missing_or_negative_stock",
+      "rows_before": 453,
+      "rows_after": 439,
+      "rows_removed": 14
+    },
+    {
+      "step": "fill_missing_category_supplier_with_unknown",
+      "rows_before": 439,
+      "rows_after": 439,
+      "rows_removed": 0,
+      "cells_modified": 14
+    }
+  ],
+  "expected_row_count_after_cleaning": 439,
+  "expected_summary_statistics": {
+    "row_count": 439,
+    "total_stock_units": 110384,
+    "inventory_value_at_cost": 299555166.12,
+    "inventory_value_at_selling_price": 442296148.75,
+    "potential_gross_profit": 142740982.63,
+    "average_margin_percentage": 31.15,
+    "items_at_or_below_reorder_level": 54,
+    "items_out_of_stock": 0,
+    "items_missing_reorder_level": 6,
+    "products_per_category": {
+      "Cleaning Supplies": 95,
+      "Electronics": 83,
+      "Furniture": 85,
+      "Hardware": 97,
+      "Stationery": 73,
+      "Unknown": 6
+    },
+    "stock_value_by_category": {
+      "Cleaning Supplies": 4796220.07,
+      "Electronics": 98986136.99,
+      "Furniture": 154388059.85,
+      "Hardware": 35160106.38,
+      "Stationery": 3759866.95,
+      "Unknown": 2464775.88
+    },
+    "products_per_supplier": {
+      "Apex Supply Co.": 89,
+      "Bluegate Wholesale": 63,
+      "Cedar Line Traders": 68,
+      "Delta Peak Distributors": 88,
+      "Evergreen Sourcing": 72,
+      "Falcon Ridge Imports": 51,
+      "Unknown": 8
+    }
+  }
+}

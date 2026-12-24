@@ -1,0 +1,262 @@
+{
+  "dataset": "retail_validation",
+  "role": "validation",
+  "description": "Independent retail hold-out set for 2026: different seed, order IDs, customers, year, size and anomaly mix. Not derived from retail_sales.",
+  "generator_version": "1.0.0",
+  "seed": 314159,
+  "generation_plan": {
+    "base_rows": 380,
+    "exact_duplicates": 20,
+    "conflicting_duplicates": 0,
+    "order_id_start": 500001,
+    "customer_id_range": [
+      5000,
+      6999
+    ],
+    "date_range": [
+      "2026-01-01",
+      "2026-12-31"
+    ],
+    "anomalies": {
+      "missing": {
+        "Customer_ID": 6,
+        "Order_Date": 4,
+        "Payment_Method": 5,
+        "City": 7,
+        "Unit_Price": 5,
+        "Quantity": 3,
+        "Total_Amount": 6
+      },
+      "invalid": {
+        "Order_Date.unparseable_date": 9,
+        "Quantity.non_positive": 7,
+        "Total_Amount.mismatch": 11,
+        "Category.non_canonical": 14
+      },
+      "whitespace": {
+        "Product": 8,
+        "City": 9,
+        "Customer_ID": 6
+      },
+      "capitalization": {
+        "Product": 10,
+        "City": 6,
+        "Payment_Method": 8
+      }
+    }
+  },
+  "files": {
+    "csv": "data/validation/retail_validation.csv",
+    "xlsx": "data/validation/retail_validation.xlsx"
+  },
+  "csv_sha256": "94c9852201166fd01466ab102fe711a10dd09bbd1faeb9b43a5d460b321ba1a7",
+  "original_row_count": 400,
+  "column_count": 10,
+  "columns": [
+    "Order_ID",
+    "Order_Date",
+    "Customer_ID",
+    "Product",
+    "Category",
+    "Quantity",
+    "Unit_Price",
+    "Total_Amount",
+    "Payment_Method",
+    "City"
+  ],
+  "duplicate_row_count": 20,
+  "duplicate_id_column": "Order_ID",
+  "duplicate_id_count": 20,
+  "missing_values_per_column": {
+    "Order_ID": 0,
+    "Order_Date": 4,
+    "Customer_ID": 6,
+    "Product": 0,
+    "Category": 0,
+    "Quantity": 3,
+    "Unit_Price": 5,
+    "Total_Amount": 6,
+    "Payment_Method": 5,
+    "City": 7
+  },
+  "invalid_values_per_column": {
+    "Order_Date": {
+      "unparseable_date": 9
+    },
+    "Quantity": {
+      "non_numeric": 0,
+      "non_positive": 7
+    },
+    "Unit_Price": {
+      "non_numeric": 0,
+      "non_positive": 0
+    },
+    "Total_Amount": {
+      "non_numeric": 0,
+      "mismatch": 11
+    },
+    "Category": {
+      "non_canonical": 14
+    }
+  },
+  "formatting_issues_per_column": {
+    "Order_ID": {
+      "leading_trailing_whitespace": 0
+    },
+    "Customer_ID": {
+      "leading_trailing_whitespace": 6
+    },
+    "Product": {
+      "leading_trailing_whitespace": 8,
+      "inconsistent_capitalization": 10
+    },
+    "Category": {
+      "leading_trailing_whitespace": 0
+    },
+    "Payment_Method": {
+      "leading_trailing_whitespace": 0,
+      "inconsistent_capitalization": 8
+    },
+    "City": {
+      "leading_trailing_whitespace": 9,
+      "inconsistent_capitalization": 6
+    }
+  },
+  "injected_anomalies": {
+    "duplicate_row_count": 20,
+    "duplicate_id_count": 20,
+    "missing_values_per_column": {
+      "Customer_ID": 6,
+      "Order_Date": 4,
+      "Payment_Method": 5,
+      "City": 7,
+      "Unit_Price": 5,
+      "Quantity": 3,
+      "Total_Amount": 6
+    },
+    "invalid_values_per_column": {
+      "Order_Date": {
+        "unparseable_date": 9
+      },
+      "Quantity": {
+        "non_positive": 7
+      },
+      "Total_Amount": {
+        "mismatch": 11
+      },
+      "Category": {
+        "non_canonical": 14
+      }
+    },
+    "formatting_issues_per_column": {
+      "Product": {
+        "leading_trailing_whitespace": 8,
+        "inconsistent_capitalization": 10
+      },
+      "City": {
+        "leading_trailing_whitespace": 9,
+        "inconsistent_capitalization": 6
+      },
+      "Customer_ID": {
+        "leading_trailing_whitespace": 6
+      },
+      "Payment_Method": {
+        "inconsistent_capitalization": 8
+      }
+    }
+  },
+  "cleaning_assumptions": [
+    "Text cells are stripped of leading/trailing whitespace.",
+    "Product, City and Payment_Method are mapped case-insensitively to their canonical spelling.",
+    "Category spellings (case variants and known synonyms such as 'Elec', 'Apparel', 'Home/Kitchen', 'Grocery', 'Sport') are mapped to the five canonical categories.",
+    "Exact duplicate rows (compared after text normalisation) are removed, keeping the first.",
+    "Rows whose Order_Date is missing or not a valid YYYY-MM-DD calendar date are removed.",
+    "Rows whose Quantity is missing, non-numeric, zero or negative are removed.",
+    "Rows whose Unit_Price is missing, non-numeric, zero or negative are removed.",
+    "Total_Amount is recalculated as Quantity x Unit_Price when it is missing, non-numeric or differs from that product by more than 0.01.",
+    "Missing Customer_ID, Payment_Method and City are filled with 'Unknown' (rows are kept).",
+    "Summary statistics are computed on the cleaned rows; money values are rounded to 2 decimals."
+  ],
+  "cleaning_steps": [
+    {
+      "step": "normalise_text",
+      "rows_before": 400,
+      "rows_after": 400,
+      "rows_removed": 0
+    },
+    {
+      "step": "remove_exact_duplicates",
+      "rows_before": 400,
+      "rows_after": 380,
+      "rows_removed": 20
+    },
+    {
+      "step": "remove_missing_or_invalid_order_date",
+      "rows_before": 380,
+      "rows_after": 367,
+      "rows_removed": 13
+    },
+    {
+      "step": "remove_missing_or_non_positive_quantity",
+      "rows_before": 367,
+      "rows_after": 357,
+      "rows_removed": 10
+    },
+    {
+      "step": "remove_missing_or_non_positive_unit_price",
+      "rows_before": 357,
+      "rows_after": 352,
+      "rows_removed": 5
+    },
+    {
+      "step": "recalculate_incorrect_or_missing_total_amount",
+      "rows_before": 352,
+      "rows_after": 352,
+      "rows_removed": 0,
+      "cells_modified": 17
+    },
+    {
+      "step": "fill_missing_customer_payment_city_with_unknown",
+      "rows_before": 352,
+      "rows_after": 352,
+      "rows_removed": 0,
+      "cells_modified": 18
+    }
+  ],
+  "expected_row_count_after_cleaning": 352,
+  "expected_summary_statistics": {
+    "row_count": 352,
+    "total_revenue": 1273807.0,
+    "average_order_value": 3618.77,
+    "median_order_value": 2097.0,
+    "total_quantity": 1043,
+    "unique_customers": 321,
+    "order_date_min": "2026-01-01",
+    "order_date_max": "2026-12-31",
+    "orders_by_category": {
+      "Clothing": 63,
+      "Electronics": 68,
+      "Groceries": 73,
+      "Home & Kitchen": 70,
+      "Sports": 78
+    },
+    "revenue_by_category": {
+      "Clothing": 329316.0,
+      "Electronics": 394526.0,
+      "Groceries": 106083.0,
+      "Home & Kitchen": 200518.0,
+      "Sports": 243364.0
+    },
+    "revenue_by_payment_method": {
+      "Cash": 264014.0,
+      "Credit Card": 261879.0,
+      "Debit Card": 250936.0,
+      "Net Banking": 98457.0,
+      "UPI": 358916.0,
+      "Unknown": 16283.0,
+      "Wallet": 23322.0
+    },
+    "top_city_by_revenue": "Lucknow",
+    "top_product_by_quantity": "Table Lamp"
+  }
+}

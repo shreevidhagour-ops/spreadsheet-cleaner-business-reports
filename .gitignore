@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------------------
+# SmartSheet .gitignore
+# Kept on purpose: data/ (synthetic demo, validation and fixture files and
+# their metadata), reports/ (documentation PDFs and screenshots), docs/,
+# assets/ and .streamlit/config.toml.
+# ---------------------------------------------------------------------------
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+
+# Secrets and local configuration (never commit these)
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Private or real spreadsheets and generated reports.
+# Keep real data outside the project, or in one of these folders.
+private/
+uploads/
+outputs/
+exports/
+/*.csv
+/*.xlsx
+/*.xls
+/*.xlsm
+*_report.xlsx
+SmartSheet_sample_*_report.xlsx
+
+# Superseded documentation (Edition 1). Kept locally, not published.
+# The second rule matches only PNGs directly in reports/screenshots/,
+# so the current screenshots in reports/screenshots/redesign/ are kept.
+reports/SmartSheet_Complete_Project_Documentation.pdf
+reports/screenshots/*.png
+
+# Office and editor temporary files
+~$*
+*.tmp
+*.bak
+*.log
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

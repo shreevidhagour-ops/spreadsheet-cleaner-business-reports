@@ -1,0 +1,3 @@
+# Synthetic data must stay byte-for-byte identical on every platform:
+# data/metadata records each CSV's SHA-256 and the tests compare exact bytes.
+data/** -text

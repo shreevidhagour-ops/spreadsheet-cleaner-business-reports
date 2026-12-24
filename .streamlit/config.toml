@@ -1,0 +1,32 @@
+# SmartSheet Streamlit configuration (local use).
+
+[theme]
+base = "light"
+primaryColor = "#4F46E5"
+backgroundColor = "#F7F8FC"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+font = "sans-serif"
+baseRadius = "0.6rem"
+borderColor = "#E2E8F0"
+showSidebarBorder = true
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+
+[server]
+# Listen on this computer only, so other devices on the network cannot open the app.
+address = "localhost"
+# Uploads are held in memory for the session only; nothing is written to disk.
+maxUploadSize = 50
+runOnSave = false
+
+[browser]
+# Do not send usage statistics to Streamlit.
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+# Show error type and message only: no stack traces with server file paths.
+showErrorDetails = "type"

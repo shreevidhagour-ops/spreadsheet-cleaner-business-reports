@@ -1,0 +1,257 @@
+{
+  "dataset": "student_management",
+  "role": "demo",
+  "description": "Fictional school records: attendance and fees.",
+  "generator_version": "1.0.0",
+  "seed": 7,
+  "generation_plan": {
+    "base_rows": 280,
+    "exact_duplicates": 10,
+    "conflicting_duplicates": 10,
+    "date_range": [
+      "2018-04-01",
+      "2025-07-31"
+    ],
+    "anomalies": {
+      "missing": {
+        "Student_Name": 5,
+        "Subject": 6,
+        "Attendance_Percentage": 6,
+        "Fee_Paid": 5,
+        "Admission_Date": 5
+      },
+      "invalid": {
+        "Attendance_Percentage.out_of_range": 9,
+        "Total_Fee.negative": 4,
+        "Fee_Paid.negative": 4,
+        "Admission_Date.unparseable_date": 6,
+        "Fee_Status.non_canonical": 18
+      },
+      "whitespace": {},
+      "capitalization": {
+        "Student_Name": 10,
+        "Class": 8,
+        "Subject": 8
+      }
+    }
+  },
+  "files": {
+    "csv": "data/demo/student_management.csv",
+    "xlsx": "data/demo/student_management.xlsx"
+  },
+  "csv_sha256": "332e40f79cf7cbcabf76f488547f455952c7b39be8547019e1c4bc945f2d8f18",
+  "original_row_count": 300,
+  "column_count": 9,
+  "columns": [
+    "Student_ID",
+    "Student_Name",
+    "Class",
+    "Subject",
+    "Attendance_Percentage",
+    "Total_Fee",
+    "Fee_Paid",
+    "Fee_Status",
+    "Admission_Date"
+  ],
+  "duplicate_row_count": 10,
+  "duplicate_id_column": "Student_ID",
+  "duplicate_id_count": 20,
+  "missing_values_per_column": {
+    "Student_ID": 0,
+    "Student_Name": 5,
+    "Class": 0,
+    "Subject": 6,
+    "Attendance_Percentage": 6,
+    "Total_Fee": 0,
+    "Fee_Paid": 5,
+    "Fee_Status": 0,
+    "Admission_Date": 5
+  },
+  "invalid_values_per_column": {
+    "Attendance_Percentage": {
+      "non_numeric": 0,
+      "out_of_range": 9
+    },
+    "Total_Fee": {
+      "non_numeric": 0,
+      "negative": 4
+    },
+    "Fee_Paid": {
+      "non_numeric": 0,
+      "negative": 4,
+      "exceeds_total_fee": 0
+    },
+    "Admission_Date": {
+      "unparseable_date": 6
+    },
+    "Fee_Status": {
+      "non_canonical": 18,
+      "inconsistent_with_amounts": 0
+    }
+  },
+  "formatting_issues_per_column": {
+    "Student_ID": {
+      "leading_trailing_whitespace": 0
+    },
+    "Student_Name": {
+      "leading_trailing_whitespace": 0,
+      "inconsistent_capitalization": 10
+    },
+    "Class": {
+      "leading_trailing_whitespace": 0,
+      "inconsistent_capitalization": 8
+    },
+    "Subject": {
+      "leading_trailing_whitespace": 0,
+      "inconsistent_capitalization": 8
+    },
+    "Fee_Status": {
+      "leading_trailing_whitespace": 0
+    }
+  },
+  "injected_anomalies": {
+    "duplicate_row_count": 10,
+    "duplicate_id_count": 20,
+    "missing_values_per_column": {
+      "Student_Name": 5,
+      "Subject": 6,
+      "Attendance_Percentage": 6,
+      "Fee_Paid": 5,
+      "Admission_Date": 5
+    },
+    "invalid_values_per_column": {
+      "Attendance_Percentage": {
+        "out_of_range": 9
+      },
+      "Total_Fee": {
+        "negative": 4
+      },
+      "Fee_Paid": {
+        "negative": 4
+      },
+      "Admission_Date": {
+        "unparseable_date": 6
+      },
+      "Fee_Status": {
+        "non_canonical": 18
+      }
+    },
+    "formatting_issues_per_column": {
+      "Student_Name": {
+        "inconsistent_capitalization": 10
+      },
+      "Class": {
+        "inconsistent_capitalization": 8
+      },
+      "Subject": {
+        "inconsistent_capitalization": 8
+      }
+    }
+  },
+  "cleaning_assumptions": [
+    "Text cells are stripped of leading/trailing whitespace.",
+    "Student_Name is converted to Title Case; Class and Subject are mapped case-insensitively to their canonical spelling.",
+    "Fee_Status spellings (case variants and synonyms such as 'Fully Paid', 'Pending', 'Due', 'Part Paid') are mapped to Paid / Partial / Unpaid.",
+    "Exact duplicate rows are removed, then remaining rows that repeat a Student_ID are removed (first occurrence kept).",
+    "Rows with a missing Student_Name are removed.",
+    "Rows whose Attendance_Percentage is present but non-numeric or outside 0-100 are removed; missing attendance is kept and excluded from attendance averages.",
+    "Rows whose Total_Fee or Fee_Paid is missing, non-numeric or negative, or where Fee_Paid exceeds Total_Fee, are removed.",
+    "Rows whose Admission_Date is missing or not a valid YYYY-MM-DD date are removed.",
+    "Missing Subject is filled with 'Unknown'.",
+    "Fee_Status is re-derived from the amounts: Paid if Fee_Paid == Total_Fee, Unpaid if Fee_Paid == 0, otherwise Partial."
+  ],
+  "cleaning_steps": [
+    {
+      "step": "normalise_text",
+      "rows_before": 300,
+      "rows_after": 300,
+      "rows_removed": 0
+    },
+    {
+      "step": "remove_exact_duplicates",
+      "rows_before": 300,
+      "rows_after": 290,
+      "rows_removed": 10
+    },
+    {
+      "step": "remove_duplicate_student_ids",
+      "rows_before": 290,
+      "rows_after": 280,
+      "rows_removed": 10
+    },
+    {
+      "step": "remove_missing_student_name",
+      "rows_before": 280,
+      "rows_after": 275,
+      "rows_removed": 5
+    },
+    {
+      "step": "remove_invalid_attendance",
+      "rows_before": 275,
+      "rows_after": 266,
+      "rows_removed": 9
+    },
+    {
+      "step": "remove_missing_or_invalid_fee_values",
+      "rows_before": 266,
+      "rows_after": 253,
+      "rows_removed": 13
+    },
+    {
+      "step": "remove_missing_or_invalid_admission_date",
+      "rows_before": 253,
+      "rows_after": 242,
+      "rows_removed": 11
+    },
+    {
+      "step": "fill_missing_subject_with_unknown",
+      "rows_before": 242,
+      "rows_after": 242,
+      "rows_removed": 0,
+      "cells_modified": 6
+    },
+    {
+      "step": "rederive_fee_status_from_amounts",
+      "rows_before": 242,
+      "rows_after": 242,
+      "rows_removed": 0,
+      "cells_modified": 0
+    }
+  ],
+  "expected_row_count_after_cleaning": 242,
+  "expected_summary_statistics": {
+    "row_count": 242,
+    "average_attendance_percentage": 83.81,
+    "students_missing_attendance": 6,
+    "low_attendance_count_below_75": 28,
+    "total_fee_billed": 12578000,
+    "total_fee_collected": 8733000,
+    "total_fee_outstanding": 3845000,
+    "collection_rate_percentage": 69.43,
+    "fee_status_counts": {
+      "Paid": 129,
+      "Partial": 81,
+      "Unpaid": 32
+    },
+    "students_per_class": {
+      "Grade 10": 33,
+      "Grade 11": 30,
+      "Grade 12": 45,
+      "Grade 6": 33,
+      "Grade 7": 34,
+      "Grade 8": 29,
+      "Grade 9": 38
+    },
+    "students_per_subject": {
+      "Computer Science": 33,
+      "English": 41,
+      "Geography": 41,
+      "History": 34,
+      "Mathematics": 40,
+      "Science": 47,
+      "Unknown": 6
+    },
+    "admission_date_min": "2018-04-09",
+    "admission_date_max": "2025-07-23"
+  }
+}

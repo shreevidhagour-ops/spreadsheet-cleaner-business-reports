@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Total_Amount,Payment_Method,City
+ORD-900002,2025-06-02,CUST-9080,Green Tea 100 Bags,Groceries,2,799,1598,Credit Card,Pune
+ORD-900003,2025-06-19,CUST-9055,Noise Cancelling Headphones,Electronics,ten,Rs. 499,error,Net Banking,Pune
+ORD-900001,2025-06-29,CUST-9076,Running Shoes,Clothing,3,"1,299",3897,Credit Card,Hyderabad
+ORD-900012,2025-06-01,CUST-9043,Bluetooth Speaker,Electronics,1,$45,45,Credit Card,Chennai
+ORD-900005,2025-06-02,CUST-9029,Rain Jacket,Clothing,two,abc,n.a.,Credit Card,Pune
+ORD-900008,2025-06-13,CUST-9056,Green Tea 100 Bags,Groceries,4,899,3596,UPI,Lucknow
+ORD-900016,2025-06-14,CUST-9070,Laptop Stand,Electronics,-,349,1745,Debit Card,Pune
+ORD-900010,2025-06-26,CUST-9026,Yoga Mat,Sports,5,?,7.5.0,Cash,Mumbai
+ORD-900014,2025-06-22,CUST-9013,Noise Cancelling Headphones,Electronics,1,649,649,Credit Card,Pune
+ORD-900013,2025-06-01,CUST-9029,Yoga Mat,Sports,3 units,1099,3297,Credit Card,Kolkata
+ORD-900015,2025-06-11,CUST-9064,Laptop Stand,Electronics,2,free,0,Credit Card,Delhi
+ORD-900007,2025-06-05,CUST-9077,Badminton Racket,Sports,1,299,#,Credit Card,Lucknow
+ORD-900004,2025-06-01,CUST-9037,Wool Sweater,Clothing,x,549,549,Debit Card,Hyderabad
+ORD-900017,2025-06-21,CUST-9033,Badminton Racket,Sports,6,two hundred,1200,Credit Card,Mumbai
+ORD-900020,2025-06-05,CUST-9027,USB-C Charger,Electronics,2,199,398,Debit Card,Bengaluru
+ORD-900011,2025-06-14,CUST-9019,USB-C Charger,Electronics,1,749,749,UPI,Chennai
+ORD-900006,2025-06-10,CUST-9040,Cotton T-Shirt,Clothing,N/A,899,--,UPI,Hyderabad
+ORD-900019,2025-06-21,CUST-9040,Denim Jeans,Clothing,3,1399,4197,Credit Card,Mumbai
+ORD-900018,2025-06-18,CUST-9010,Running Shoes,Clothing,1,,,Debit Card,Mumbai
+ORD-900009,2025-06-02,CUST-9018,Dumbbell Pair 5kg,Sports,2,249,498,Credit Card,Pune

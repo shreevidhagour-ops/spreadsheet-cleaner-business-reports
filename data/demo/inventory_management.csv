@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Stock_Quantity,Unit_Cost,Selling_Price,Supplier,Reorder_Level
+PRD-10009,Deluxe Desk Organizer,Stationery,486,455.64,0.0,Cedar Line Traders,86
+PRD-10410,Premium Desk Fan,Electronics,110,1562.27,2385.55,Cedar Line Traders,57
+PRD-10234,Heavy-Duty Floor Cleaner,Cleaning Supplies,215,214.28,331.0,Apex Supply Co.,10
+PRD-10437,Ergonomic Measuring Tape,HW,170,177.27,277.68,Apex Supply Co.,16
+PRD-10478,Premium Standing Desk,Furniture,13,,22209.92,Apex Supply Co.,13
+PRD-10055,Heavy-Duty USB Hub,Electronics,305,517.84,849.53,Delta Peak Distributors,35
+PRD-10048,Deluxe Toolbox,Hardware,457,1279.43,1771.37,  Delta Peak Distributors,71
+PRD-10010,Premium LED Monitor,Electronics,395,6761.54,8272.97,Cedar Line Traders,69
+PRD-10420,Ergonomic Wrench Set,Hardware,-7,1057.45,1451.33,Falcon Ridge Imports,15
+PRD-10459,Heavy-Duty Notebook,Stationery,340,107.0,173.9,Falcon Ridge Imports,69
+PRD-10254,Classic Toolbox,Hardware,151,661.62,1046.43,Delta Peak Distributors,49
+PRD-10393,Premium Desk Fan,Electronics,200,1713.7,2346.41,Falcon Ridge Imports,85
+PRD-10224,Portable Side Table,Furniture,261,2963.43,3849.09,Falcon Ridge Imports,77
+PRD-10389,Eco Wrench Set,Hardware,8,504.52,902.08,Cedar Line Traders,84
+PRD-10150,Ergonomic LED Monitor,Electronics,234,10159.99,14004.27,Delta Peak Distributors,53
+PRD-10266,Portable Utility Knife,Hardware,398,114.29,172.75,Apex Supply Co.,27
+PRD-10279,Heavy-Duty Drill Set,Hardware,267,4050.47,7209.87,Cedar Line Traders,94
+PRD-10251,Deluxe Desk Fan,,381,1229.05,1499.76,Cedar Line Traders,73
+PRD-10301,Eco Webcam,Electronics,346,1497.23,1918.38,Falcon Ridge Imports,33
+PRD-10470,Heavy-Duty Hand Sanitizer,Cleaning Supplies,227,189.36,309.83,Falcon Ridge Imports,40
+PRD-10227,Premium Utility Knife,Hardware,162,111.92,149.69,  Apex Supply Co.,21
+PRD-10320,Compact Toolbox,Hardware,224,804.94,1286.83,Falcon Ridge Imports,94
+PRD-10167,Portable Side Table,Furniture,470,1242.19,1925.73,Bluegate Wholesale,32
+PRD-10280,Eco Desk Fan,Electronics,81,1692.5,2999.53,Evergreen Sourcing,31
+PRD-10152,Deluxe Webcam,Electronics,466,1736.33,2220.33,Delta Peak Distributors,56
+PRD-10465,Portable Toolbox,Hardware,53,1169.18,1756.97,Evergreen Sourcing,29
+PRD-10187,Eco Utility Knife,Hardware,361,66.72,95.52,Delta Peak Distributors,21
+PRD-10421,Classic Desk Organizer,Stationery,289,523.41,847.0,Evergreen Sourcing,44
+PRD-10191,Classic Stapler,Stationery,336,260.61,468.5,Falcon Ridge Imports,68
+PRD-10086,Heavy-Duty Floor Cleaner,Cleaning Supplies,114,233.93,301.6,Cedar Line Traders,62
+PRD-10246,Heavy-Duty Wrench Set,Hardware,,727.96,850.34,Delta Peak Distributors,47
+PRD-10119,Premium Sticky Notes,Stationary,35,68.2,95.28,Bluegate Wholesale,87
+PRD-10201,Eco Floor Cleaner,Cleaning Supplies,143,148.63,225.51,Falcon Ridge Imports,27
+PRD-10092,Premium Filing Cabinet,Furniture,258,7052.38,8614.12,Cedar Line Traders,39
+PRD-10417,Classic LED Monitor,Electronics,487,13168.97,20513.41,Evergreen Sourcing,35
+PRD-10106,Portable Desk Organizer,Stationery,358,646.68,1149.14,Cedar Line Traders,45
+PRD-10347,Heavy-Duty Floor Cleaner,Cleaning Supplies,54,241.53,321.25,Falcon Ridge Imports,75
+PRD-10200,Ergonomic Floor Cleaner,Cleaning Supplies,44,128.08,196.94,Delta Peak Distributors,37
+PRD-10203,Classic Desk Fan,Electronics,267,1978.69,2335.78,Evergreen Sourcing,91
+PRD-10242,Premium Floor Cleaner,Cleaning Supplies,296,,261.68,Falcon Ridge Imports,73
+PRD-10365,Compact Notebook,Stationery,448,54.62,90.11,Bluegate Wholesale,26
+PRD-10216,Eco Hand Sanitizer,Cleaning Supplies,27,54.62,88.66,Apex Supply Co.,14
+PRD-10108,Eco LED Monitor,Electronics,388,10345.77,18590.83,Bluegate Wholesale,16
+PRD-10017,Heavy-Duty Side Table,Furniture,416,1532.47,2415.15,Falcon Ridge Imports,
+PRD-10157,Premium Bookshelf,Furniture,388,2756.42,4182.63,Cedar Line Traders,42
+PRD-10244,Ergonomic Desk Fan,Electronics,70,1084.13,1763.62,Cedar Line Traders,99
+PRD-10192,Portable LED Monitor,Electronics,195,11723.44,19433.44,Apex Supply Co.,17
+PRD-10124,Portable Power Bank,Electronics,390,1553.92,2437.67,Apex Supply Co.,47
+PRD-10456,Portable Hand Sanitizer,Cleaning Supplies,376,137.46,190.61,Evergreen Sourcing,
+PRD-10321,Ergonomic Notebook,Stationery,19,-78.16,116.95,Evergreen Sourcing,73
+PRD-10004,Heavy-Duty Toolbox,Hardware,65,971.33,1363.94,Falcon Ridge Imports,81
+PRD-10463,Classic Filing Cabinet,Furniture,375,7271.0,12457.25,Falcon Ridge Imports,83
+PRD-10138,Deluxe Microfiber Cloth,Cleaning Supplies,21,138.14,197.68,Delta Peak Distributors,49
+PRD-10170,Ergonomic Wrench Set,Hardware,149,901.91,1493.85,Apex Supply Co.,73
+PRD-10451,Classic Toolbox,Hardware,243,1020.81,1753.3,Delta Peak Distributors,49
+PRD-10110,Ergonomic Hand Sanitizer,Cleaning Supplies,446,105.05,170.43,Apex Supply Co.,15
+PRD-10295,Compact Bookshelf,Furniture,58,6153.07,10277.94,Evergreen Sourcing,56
+PRD-10045,Eco Trash Bags,Cleaning Supplies,204,155.74,231.22,Cedar Line Traders,75
+PRD-10303,Premium LED Monitor,Electronics,382,11833.18,18182.34,Delta Peak Distributors,14
+PRD-10294,Eco Desk Organizer,Stationery,70,582.57,1033.64,Evergreen Sourcing,77
+PRD-10008,Classic Microfiber Cloth,Cleaning Supplies,227,104.39,160.7,Falcon Ridge Imports,94
+PRD-10446,Portable LED Monitor,Electronics,177,-7806.26,14034.12,Evergreen Sourcing,89
+PRD-10265,Eco Desk Fan,Electronics,492,1155.23,1441.71,Bluegate Wholesale,93
+PRD-10435,Compact Hand Sanitizer,Cleaning Supplies,238,119.47,212.59,aPeX sUpPlY cO.,25
+PRD-10388,Premium Mop Kit,Cleaning Supplies,69,577.2,701.53,Falcon Ridge Imports,60
+PRD-10129,Portable Filing Cabinet,Furniture,454,6965.08,9026.62,Evergreen Sourcing,22
+PRD-10469,Ergonomic Microfiber Cloth,Cleaning Supplies,211,86.77,112.72,Evergreen Sourcing,11
+PRD-10329,  Eco Utility Knife,Hardware,165,212.4,335.22,Bluegate Wholesale,32
+PRD-10028,Ergonomic Bookshelf,Furniture,455,6655.46,10130.99,Evergreen Sourcing,19
+PRD-10360,Eco Wrench Set,Hardware,-28,1333.72,1868.8,Delta Peak Distributors,60
+PRD-10304,Classic Drill Set,Hardware,73,1980.14,3468.23,Falcon Ridge Imports,52
+PRD-10309,Classic Webcam,Electronics,146,2543.6,3679.23,Evergreen Sourcing,97
+PRD-10334,Compact Office Chair,Furniture,115,3820.74,6292.16,Delta Peak Distributors,54
+PRD-10113,Ergonomic Office Chair,Furniture,258,4545.84,7941.2,Evergreen Sourcing,100
+PRD-10031,Classic Gel Pen Set,Stationery,77,154.48,254.48,Apex Supply Co.,35
+PRD-10445,Eco Power Bank,Electronics,168,1580.71,2786.59,Delta Peak Distributors,37
+PRD-10370,Compact Drill Set,Hardware,212,1795.94,2928.58,EVERGREEN SOURCING,59
+PRD-10144,Premium LED Monitor,Electronics,212,8176.06,9893.07,Delta Peak Distributors,98
+PRD-10084,Portable Hand Sanitizer,Cleaning Supplies,192,138.7,172.78,Cedar Line Traders,24
+PRD-10397,Ergonomic Desk Fan,Electronics,175,1559.94,2138.26,Apex Supply Co.,24
+PRD-10236,Ergonomic Sticky Notes,Stationery,430,75.64,103.99,Bluegate Wholesale,91
+PRD-10041,Eco Gel Pen Set,Stationery,135,224.9,386.17,Delta Peak Distributors,68
+PRD-10449,Deluxe Notebook,Stationery,267,92.2,150.17,Delta Peak Distributors,100
+PRD-10441,Portable Mop Kit,Cleaning Supplies,327,867.08,1377.84,Apex Supply Co.,22
+PRD-10074,Premium Hand Sanitizer,Cleaning Supplies,-4,166.31,257.64,Delta Peak Distributors,70
+PRD-10024,Eco USB Hub,Electronics,466,461.83,796.82,Apex Supply Co.,15
+PRD-10383,Heavy-Duty Webcam,Electronics,27,1903.13,2922.83,Evergreen Sourcing,17
+PRD-10302,Premium Microfiber Cloth,Cleaning Supplies,309,51.36,72.88,Cedar Line Traders,80
+PRD-10444,Premium Measuring Tape,Hardware,63,188.15,248.21,Bluegate Wholesale,55
+PRD-10139,Heavy-Duty Hand Sanitizer,Cleaning Supplies,251,136.07,171.58,Delta Peak Distributors,24
+PRD-10012,Deluxe Stapler,Stationery,365,153.0,199.45,Bluegate Wholesale,72
+PRD-10325,Deluxe Desk Fan,Electronics,487,1365.89,2222.3,Cedar Line Traders,73
+PRD-10440,Portable Stapler,Stationery,155,232.34,292.44,Evergreen Sourcing,22
+PRD-10280,Eco Desk Fan,Electronics,492,1692.5,2999.53,Evergreen Sourcing,31
+PRD-10472,Compact USB Hub,Electronics,467,776.62,958.87,Cedar Line Traders,28
+PRD-10081,Ergonomic Sticky Notes,Stationery,291,85.86,106.82,Apex Supply Co.,48
+PRD-10426,Compact Trash Bags,Cleaning Supplies,415,122.64,162.61,Evergreen Sourcing,42
+PRD-10395,Portable LED Monitor,Electronics,206,7771.5,12230.1,Apex Supply Co.,59
+PRD-10099,Ergonomic Stapler,Office Supplies,479,126.36,172.55,Cedar Line Traders,68
+PRD-10427,Premium Hand Sanitizer,Cleaning Supplies,210,-192.95,294.41,Bluegate Wholesale,20
+PRD-10285,Compact Sticky Notes,Stationery,20,59.03,99.61,Falcon Ridge Imports,91
+PRD-10133,Ergonomic Wrench Set,HW,431,765.75,1351.23,Bluegate Wholesale,15
+PRD-10075, Premium Hand Sanitizer ,Cleaning Supplies,142,123.21,216.33,Apex Supply Co.,50
+PRD-10364,Deluxe Power Bank,Electronics,22,1307.84,1539.77,Cedar Line Traders,76
+PRD-10154,Ergonomic Bookshelf,Furniture,98,4518.38,7444.06,Evergreen Sourcing,22
+PRD-10046,Deluxe Mop Kit,Cleaning Supplies,372,592.86,993.75,Apex Supply Co.,17
+PRD-10170,Ergonomic Wrench Set,Hardware,107,901.91,1493.85,Apex Supply Co.,73
+PRD-10213,Ergonomic Sticky Notes,Stationery,405,86.14,128.93,Delta Peak Distributors,97
+PRD-10102,Deluxe Microfiber Cloth,Cleaning Supplies,304,66.58,86.73,Delta Peak Distributors,65
+PRD-10336,Portable Floor Cleaner,Cleaning Supplies,77,181.42,248.17,eVeRgReEn SoUrCiNg,42
+PRD-10067,Classic Notebook,Stationery,464,39.01,54.37,Apex Supply Co.,95
+PRD-10408,Eco Notebook,Stationery,311,38.87,64.35,Cedar Line Traders,70
+PRD-10235,Premium Filing Cabinet,Furniture,117,,4842.08,Evergreen Sourcing,60
+PRD-10332,Ergonomic Bookshelf,Furniture,489,4934.5,7919.51,Delta Peak Distributors,55
+PRD-10037,Eco Toolbox,Hardware,173,1272.55,1547.4,Cedar Line Traders,32
+PRD-10186,Premium Notebook,Stationery,143,82.93,115.24,Bluegate Wholesale,66
+PRD-10400,Portable Webcam,Electronics,81,2011.64,3096.11,Cedar Line Traders,45
+PRD-10042,Deluxe Trash Bags,Cleaning Supplies,199,213.34,280.77,Falcon Ridge Imports,
+PRD-10020,Eco Gel Pen Set,Stationery,389,198.3,260.98,Apex Supply Co.,99
+PRD-10327,Premium Hand Sanitizer,Cleaning Supplies,37,121.91,142.29,Evergreen Sourcing,64
+PRD-10366,Deluxe Desk Organizer,Stationery,425,515.23,833.96,Delta Peak Distributors,16
+PRD-10161,Classic Sticky Notes,Stationery,101,51.8,74.28,Delta Peak Distributors,47
+PRD-10264,Classic Side Table,Furniture,294,1630.77,2033.39,Cedar Line Traders,79
+PRD-10163,,Cleaning Supplies,360,108.83,179.82,Bluegate Wholesale,37
+PRD-10105,Compact USB Hub,Electronics,52,675.03,1108.82,Cedar Line Traders,56
+PRD-10078,Deluxe Standing Desk,Furniture,434,19692.82,26873.1,Bluegate Wholesale,67
+PRD-10293,Heavy-Duty Microfiber Cloth,Cleaning Supplies,340,56.16,86.4,Falcon Ridge Imports,93
+PRD-10468,Portable Trash Bags,Cleaning Supplies,168,182.07,297.06,Falcon Ridge Imports,51
+PRD-10005,Ergonomic Toolbox,Hardware,456,1020.02,1423.57,Falcon Ridge Imports,94
+PRD-10181,Classic Standing Desk,Furniture,341,13629.58,17172.22,Evergreen Sourcing,79
+PRD-10233,Deluxe Trash Bags,Cleaning Supplies,50,82.08,124.89,BLUEGATE WHOLESALE,37
+PRD-10223,Compact Filing Cabinet,Furniture,329,6754.07,10848.45,Evergreen Sourcing,98
+PRD-10088,Premium Hand Sanitizer,cleaning supplies,424,87.36,102.12,Apex Supply Co.,100
+PRD-10082,Deluxe Mop Kit,Cleaning Supplies,377,319.08,507.65,Apex Supply Co.,15
+PRD-10273,Portable Power Bank,Electronics,170,1145.97,2034.4,Delta Peak Distributors,75
+PRD-10239,Ergonomic Power Bank,Electronics,268,1514.59,1862.03,Apex Supply Co.,40
+PRD-10126,Ergonomic Desk Organizer,Stationery,195,258.64,406.47,Apex Supply Co.,84
+PRD-10206,Deluxe Toolbox,Hardware,287,1579.47,2618.01,Bluegate Wholesale,59
+PRD-10455,Premium Desk Organizer,Stationery,47,0.0,732.77,Falcon Ridge Imports,91
+PRD-10316,Portable Drill Set,Hardware,276,4366.88,5611.57,Apex Supply Co.,96
+PRD-10151,Eco Desk Organizer,Stationery,461,304.97,431.99,Delta Peak Distributors,54
+PRD-10287,Compact Desk Organizer,Stationery,171,514.25,772.52,Bluegate Wholesale,84
+PRD-10050,Eco Bookshelf,Furniture,146,3051.72,3845.62,Bluegate Wholesale,21
+PRD-10111,Premium Filing Cabinet,Furniture,423,5387.05,8024.29,Delta Peak Distributors,50
+PRD-10023,  Premium Standing Desk,Furniture,329,19948.2,23457.74,Bluegate Wholesale,84
+PRD-10278,Ergonomic Side Table,Furniture,30,2505.28,3487.06,Apex Supply Co.,86
+PRD-10269,Classic LED Monitor,Electronics,338,7764.44,11169.12,Evergreen Sourcing,27
+PRD-10156,Classic Filing Cabinet,Furniture,263,4774.11,8085.33,Evergreen Sourcing,76
+PRD-10381,Compact Notebook,Stationery,48,106.3,148.02,Bluegate Wholesale  ,55
+PRD-10064,Premium Gel Pen Set,Stationery,219,86.49,111.58,Bluegate Wholesale,24
+PRD-10282,Heavy-Duty Mop Kit,Cleaning Supplies,413,359.02,575.78,Cedar Line Traders,92
+PRD-10071,Ergonomic Microfiber Cloth,Cleaning Supplies,455,53.93,94.19,Bluegate Wholesale,18
+PRD-10069,Ergonomic Trash Bags,Cleaning Supplies,196,115.28,179.16,Delta Peak Distributors,38
+PRD-10385,Ergonomic Desk Fan,Electronics,127,1542.07,2152.85,Delta Peak Distributors,58
+PRD-10467,Heavy-Duty Bookshelf,Furniture,66,6227.62,9013.33,Delta Peak Distributors,21
+PRD-10379,Portable Office Chair,Furniture,480,7713.11,11176.46,Evergreen Sourcing,10
+PRD-10001,Heavy-Duty Mop Kit,Cleaning Supplies,318,639.05,1138.74,Apex Supply Co.,72
+PRD-10283,Portable Filing Cabinet,Furniture,458,7516.85,12508.18,Delta Peak Distributors,22
+PRD-10096,Classic Gel Pen Set,Stationery,191,188.1,264.88,Apex Supply Co.,15
+PRD-10043,Compact Microfiber Cloth,Cleaning Supplies,8,46.28,64.48,Cedar Line Traders,48
+PRD-10184,Eco Notebook,stationery,397,80.33,133.46,Bluegate Wholesale,70
+PRD-10016,Eco Drill Set,Hardware,439,1613.78,2364.56,aPeX sUpPlY cO.,72
+PRD-10136,Compact Trash Bags,Cleaning,143,64.08,101.16,Falcon Ridge Imports,96
+PRD-10342,Deluxe Wrench Set,Hardware,265,1277.83,-1720.63,Apex Supply Co.,78
+PRD-10220,Compact Bookshelf,Furnitures,256,6910.67,10850.11,Evergreen Sourcing,45
+PRD-10025,Deluxe Bookshelf,Furniture,161,6608.94,11187.29,Evergreen Sourcing,27
+PRD-10243,Premium Toolbox,Hardware,52,1615.41,2162.14,Cedar Line Traders,58
+PRD-10413,Classic Filing Cabinet,Furniture,238,7800.42,12534.21,Apex Supply Co.,48
+PRD-10015,Eco Desk Organizer,Stationery,132,536.19,878.85,Cedar Line Traders,22
+PRD-10349,Classic Measuring Tape,Hardware,372,267.79,463.47,Cedar Line Traders,21
+PRD-10263,,Hardware,183,2769.6,3905.24,Cedar Line Traders,32
+PRD-10039,Eco Sticky Notes,Stationery,318,61.92,0.0,Delta Peak Distributors,20
+PRD-10127,Eco Stapler,Stationery,428,181.78,258.87,Delta Peak Distributors,64
+PRD-10331,Compact LED Monitor,Electronics,131,6866.33,9384.54,Evergreen Sourcing,57
+PRD-10183,Deluxe Mop Kit,Cleaning Supplies,35,374.79,543.03,Apex Supply Co.,81
+PRD-10274,Eco Drill Set,Hardware,43,2308.72,2956.34,Cedar Line Traders,60
+PRD-10080,Portable Floor Cleaner,Cleaning Supplies,224,253.48,455.78,dElTa PeAk DiStRiBuToRs,45
+PRD-10399,Portable Webcam,Electronics,197,3175.11,4756.36,,11
+PRD-10053,ergonomic wrench set,Hardware,165,1155.55,1412.65,Apex Supply Co.,87
+PRD-10479,ERGONOMIC LED MONITOR,Electronics,24,12635.55,21788.79,Evergreen Sourcing,20
+PRD-10058,Eco Utility Knife,Hardware,497,155.2,235.84,Falcon Ridge Imports,29
+PRD-10453,Heavy-Duty Trash Bags,Cleaning Supplies,351,128.16,180.78,Evergreen Sourcing,16
+PRD-10076,Classic Sticky Notes,Stationery,484,47.26,60.03,Cedar Line Traders,15
+PRD-10255,Premium Notebook,Stationery,55,-42.54,63.45,Delta Peak Distributors,29
+PRD-10087,Heavy-Duty Desk Fan,Electronics,141,1703.37,2931.35,,88
+PRD-10188,Portable Sticky Notes,Stationery,152,81.96,146.16,Delta Peak Distributors,79
+PRD-10405,,Furniture,258,4206.6,6283.36,Falcon Ridge Imports,99
+PRD-10292,Classic Drill Set,Hardware,117,2623.79,3120.6,Delta Peak Distributors,53
+PRD-10352,Deluxe Measuring Tape,Hardware,173,117.44,136.32,Delta Peak Distributors,49
+PRD-10256,Eco Toolbox,Tools & Hardware,449,1274.92,2022.83,Delta Peak Distributors,31
+PRD-10013,Premium Wrench Set,Hardware,306,1129.93,1752.52,Delta Peak Distributors,46
+PRD-10359,Portable Trash Bags,Cleaning Supplies,221,151.46,256.39,Bluegate Wholesale,44
+PRD-10461,,Cleaning Supplies,102,146.64,240.36,Apex Supply Co.,84
+PRD-10118,Deluxe LED Monitor,Electronics,226,10240.76,17142.59,Delta Peak Distributors,100
+PRD-10458,Compact Toolbox,Hardware,120,738.59,1123.73,Evergreen Sourcing,73
+PRD-10070,Classic Office Chair,Furniture,,6487.65,9206.89,Falcon Ridge Imports,19
+PRD-10060,Heavy-Duty Stapler,Stationery,440,238.46,387.1,Apex Supply Co.,34
+PRD-10091,Deluxe Standing Desk,FURNITURE,153,14710.23,22710.92,Apex Supply Co.,83
+PRD-10337,Portable Measuring Tape,Hardware,18,101.58,179.56,Delta Peak Distributors,53
+PRD-10072,Heavy-Duty Wrench Set,Hardware,154,670.35,1204.01,Delta Peak Distributors,71
+PRD-10169,  Heavy-Duty Microfiber Cloth,Cleaning Supplies,132,102.63,153.85,Cedar Line Traders,29
+PRD-10276,Heavy-Duty Hand Sanitizer,Cleaning Supplies,52,158.09,208.67,Apex Supply Co.,51
+PRD-10259,Classic Sticky Notes,Stationery,373,61.27,84.71,Apex Supply Co.,37
+PRD-10343,Premium Floor Cleaner,Cleaning Supplies,383,271.41,352.04,Apex Supply Co.,16
+PRD-10340,Ergonomic Mop Kit,Cleaning Supplies,281,534.1,700.35,Cedar Line Traders,79
+PRD-10120,Premium Microfiber Cloth,Cleaning Supplies,174,127.33,175.37,Apex Supply Co.,74
+PRD-10466,Compact Stapler,Stationery,388,176.93,273.0,Evergreen Sourcing,89
+PRD-10344,Portable Power Bank,Electronics,318,939.81,1659.57,Cedar Line Traders,33
+PRD-10475,cOmPaCt WrEnCh SeT,Hardware,115,957.32,1628.71,Evergreen Sourcing,85
+PRD-10403,Premium Drill Set,Hardware,353,2495.28,3771.17,Bluegate Wholesale,40
+PRD-10391,Classic Gel Pen Set,Stationery,420,221.28,340.32,Evergreen Sourcing,19
+PRD-10398,Ergonomic Drill Set,Hardware,21,1889.62,2436.39,Falcon Ridge Imports,17
+PRD-10326,Compact Side Table,Furniture,6,3154.51,4469.41,Evergreen Sourcing,42
+PRD-10226,Deluxe LED Monitor,Electronics,491,7495.43,8843.41,Evergreen Sourcing,25
+PRD-10268,Eco Filing Cabinet,Furniture,137,5929.26,7395.44,Apex Supply Co.,25
+PRD-10252,Compact Measuring Tape,Hardware,416,216.86,277.84,Delta Peak Distributors,63
+PRD-10386,Deluxe Power Bank,Electronics,276,1748.13,2205.05,Falcon Ridge Imports,18
+PRD-10480,Premium Side Table,Furniture,169,2775.58,3277.75,Falcon Ridge Imports,17
+PRD-10065,Compact Bookshelf,Furniture,149,4779.61,8497.53,Bluegate Wholesale,26
+PRD-10361,DELUXE SIDE TABLE,Furniture,363,3483.0,4264.7,Delta Peak Distributors,49
+PRD-10317,Heavy-Duty Gel Pen Set,Stationery,434,182.09,233.11,Evergreen Sourcing,55
+PRD-10305,Premium Side Table,Furniture,316,2311.37,3002.27,Cedar Line Traders,15
+PRD-10195,Eco Mop Kit,Cleaning Supplies,201,510.85,683.97,Bluegate Wholesale,20
+PRD-10217,Portable Mop Kit,Cleaning Supplies,324,842.57,1017.66,Cedar Line Traders,37
+PRD-10132,Deluxe Mop Kit,Cleaning Supplies,347,351.31,404.28,Evergreen Sourcing,90
+PRD-10035,Classic Standing Desk,FURNITURE,61,14805.16,21639.98,Cedar Line Traders,79
+PRD-10289,Deluxe Notebook,Stationery,352,34.11,39.85,Evergreen Sourcing,37
+PRD-10411,Premium Utility Knife,HW,7,72.31,105.27,Cedar Line Traders,29
+PRD-10197,Compact Desk Fan,ELECTRONICS,132,1490.45,2408.26,Cedar Line Traders,44
+PRD-10024,Eco USB Hub,Electronics,466,461.83,796.82,Apex Supply Co.,15
+PRD-10418,Portable Webcam,Electronics,55,1608.16,2447.53,Apex Supply Co.,20
+PRD-10314,Premium Bookshelf,Furniture,464,3634.45,price?,Apex Supply Co.,14
+PRD-10385,Ergonomic Desk Fan,Electronics,127,1542.07,2152.85,Delta Peak Distributors,58
+PRD-10238,Premium Office Chair,Furniture,49,6566.54,11424.72,Apex Supply Co.,39
+PRD-10109,Eco Standing Desk,Furniture,38,12569.38,17047.36,Falcon Ridge Imports,68
+PRD-10066,Classic Wrench Set,Hardware,111,1562.87,1967.02,Delta Peak Distributors,100
+PRD-10044,Portable Drill Set,Hardware,355,3906.87,5141.9,Apex Supply Co.,88
+PRD-10457,Heavy-Duty Side Table,,47,1445.01,1847.75,Bluegate Wholesale,41
+PRD-10228,Classic Drill Set,Hardware,336,3437.19,5192.16,Falcon Ridge Imports,69
+PRD-10145,Eco LED Monitor,Electronics,118,12054.47,16819.2,Apex Supply Co.,14
+PRD-10202,Classic LED Monitor,Electronics,480,13837.58,17758.83,Evergreen Sourcing,50
+PRD-10219,Ergonomic Drill Set,Hardware,364,4134.73,4959.78,Cedar Line Traders,20
+PRD-10159,Classic Toolbox,Hardware,389,1713.22,2208.2,Bluegate Wholesale,67
+PRD-10409,Compact Side Table,Furniture,497,2578.8,3037.92,Bluegate Wholesale,90
+PRD-10267,Premium Trash Bags,Cleaning Supplies,92,210.54,353.85,Evergreen Sourcing,26
+PRD-10205,Heavy-Duty Gel Pen Set,Stationery,12,242.65,321.64,Bluegate Wholesale,89
+PRD-10260,Eco USB Hub,Electronics,-32,530.43,699.62,Falcon Ridge Imports,19
+PRD-10377,Portable Measuring Tape,Hardware,450,199.81,276.87,Apex Supply Co.,78
+PRD-10196,Classic Measuring Tape,Hardware,196,274.8,423.25,Cedar Line Traders,42
+PRD-10241,Ergonomic Side Table,Furniture,484,2370.55,3063.45,Evergreen Sourcing,51
+PRD-10311,Deluxe Wrench Set,Hardware,162,649.63,972.62,Bluegate Wholesale,83
+PRD-10450,Deluxe USB Hub,electronics,149,605.28,793.49,Apex Supply Co.,79
+PRD-10182,Heavy-Duty Microfiber Cloth,Cleaning Supplies,82,88.31,113.25,Bluegate Wholesale,48
+PRD-10443,Classic Filing Cabinet,Furniture,163,3319.08,5420.13,Delta Peak Distributors,66
+PRD-10168,Deluxe Utility Knife,Hardware,394,221.73,329.16,Apex Supply Co.,59
+PRD-10422,Ergonomic Drill Set,Hardware,489,3679.05,5249.46,Apex Supply Co.,35
+PRD-10135,Portable Floor Cleaner,Cleaning Supplies,-50,229.18,275.17,Evergreen Sourcing,25
+PRD-10026,Eco Bookshelf,Furniture,45,5722.67,10218.82,Evergreen Sourcing,39
+PRD-10050,Eco Bookshelf,Furniture,146,3051.72,3845.62,Bluegate Wholesale,21
+PRD-10193,Eco Stapler,Stationery,456,259.44,446.9,Bluegate Wholesale,16
+PRD-10297,Classic LED Monitor,Electronics,389,10388.14,12256.32,Evergreen Sourcing,62
+PRD-10002,Classic Side Table,Furniture,,2507.05,3350.45,Falcon Ridge Imports,98
+PRD-10003,Compact Mop Kit,Cleaning Supplies,435,580.51,1018.67,Bluegate Wholesale,36
+PRD-10286,   Ergonomic Bookshelf   ,Furniture,364,6364.03,9874.51,Evergreen Sourcing,83
+PRD-10429,Portable Webcam,Electronic Goods,241,1575.5,2816.2,Bluegate Wholesale,63
+PRD-10351,Premium Bookshelf,Furniture,244,3561.84,4472.86,Bluegate Wholesale,15
+PRD-10194,Portable Trash Bags,Cleaning Supplies,46,72.56,104.79,Bluegate Wholesale,81
+PRD-10049,Portable Standing Desk,Furniture,467,21377.57,34313.82,Apex Supply Co.,79
+PRD-10225,Premium Desk Fan,Electronics,71,0.0,2412.3,Cedar Line Traders,49
+PRD-10376,Premium Toolbox,,450,802.48,1274.49,Falcon Ridge Imports,20
+PRD-10211,Compact Power Bank,Electronics,332,1406.22,2181.95,Apex Supply Co.,53
+PRD-10253,Portable LED Monitor,Electronics,499,8706.44,11390.76,Bluegate Wholesale,34
+PRD-10054,Ergonomic Measuring Tape,Hardware,326,133.51,163.39,Evergreen Sourcing,72
+PRD-10175,Heavy-Duty Measuring Tape,Hardware,200,249.64,378.75,Evergreen Sourcing,26
+PRD-10077,Portable Desk Fan,Electronics,123,1046.48,1560.57,Apex Supply Co.,72
+PRD-10147,Premium Wrench Set,Hardware,394,639.44,874.52,Cedar Line Traders,48
+PRD-10354,Eco Notebook,Stationery,383,111.06,168.17,Delta Peak Distributors,
+PRD-10296,Ergonomic Drill Set,Hardware,363,3639.22,5945.03,Cedar Line Traders,
+PRD-10100,Eco Office Chair,Furniture,431,6779.98,10999.45,Delta Peak Distributors,17
+PRD-10357,Classic Office Chair,Furniture,-48,5420.7,7356.09,Delta Peak Distributors,28
+PRD-10210,Deluxe Office Chair,Furniture,71,5182.29,9004.12,Delta Peak Distributors,19
+PRD-10367,Compact Utility Knife,Hardware,3,150.46,197.72,Bluegate Wholesale,42
+PRD-10425,Eco Hand Sanitizer,Cleaning Supplies,470,107.85,135.62,Cedar Line Traders,34
+PRD-10323,Premium Drill Set,Hardware,262,1933.65,2748.81,Delta Peak Distributors,46
+PRD-10189,Heavy-Duty Measuring Tape,Hardware,-7,188.14,297.09,Delta Peak Distributors,89
+PRD-10073,Classic Office Chair,Furniture,268,8125.28,13268.89,Apex Supply Co.,28
+PRD-10248,Deluxe Office Chair,Furniture,124,6642.36,11425.33,bluegate wholesale,67
+PRD-10173,Classic LED Monitor,Electronics,446,12555.17,21439.24,Apex Supply Co.,29
+PRD-10322,Deluxe Standing Desk  ,Furniture,281,16753.7,21948.61,Delta Peak Distributors,64
+PRD-10196,Classic Measuring Tape,Hardware,151,274.8,423.25,Cedar Line Traders,42
+PRD-10333,Portable Floor Cleaner,Cleaning Supplies,211,198.01,311.17,Falcon Ridge Imports,25
+PRD-10029,Classic Office Chair,Furniture,306,5570.96,8742.07,Evergreen Sourcing,45
+PRD-10011,Eco Gel Pen Set,Stationery,172,172.58,285.72,Delta Peak Distributors,82
+PRD-10214,Premium Power Bank,Electronics,16,1415.29,1819.74,Cedar Line Traders,61
+PRD-10281,Premium Webcam,Electronics,497,2132.92,3031.24,Bluegate Wholesale,34
+PRD-10097,Premium Office Chair,Furniture,307,5860.23,9348.44,Delta Peak Distributors,35
+PRD-10061,Portable Mop Kit,Cleaning Supplies,18,455.6,586.85,Falcon Ridge Imports,92
+PRD-10353,Ergonomic Utility Knife,Hardware,91,199.15,288.36,Evergreen Sourcing,96
+PRD-10433,Deluxe Hand Sanitizer,Cleaning Supplies,308,54.18,77.21,Bluegate Wholesale,96
+PRD-10477,Eco Office Chair,Furnitures,280,4031.51,7198.47,Apex Supply Co.,64
+PRD-10122,Deluxe Sticky Notes,Stationery,364,38.08,49.11,Evergreen Sourcing,24
+PRD-10036,Ergonomic Filing Cabinet,Furniture,218,5635.09,7700.92,Delta Peak Distributors,31
+PRD-10245,Eco Toolbox,Hardware,401,662.84,1111.29,Apex Supply Co.,21
+PRD-10149,Deluxe Standing Desk,Furniture,59,14792.95,23895.47,Bluegate Wholesale,35
+PRD-10462,Premium Webcam,Electronics,180,1977.17,2504.59,Bluegate Wholesale,31
+PRD-10416,Portable Measuring Tape,Hardware,447,116.03,165.64,Delta Peak Distributors,84
+PRD-10328,Eco Toolbox,Hardware,480,1761.77,2127.82,,15
+PRD-10418,Portable Webcam,Electronics,150,1608.16,2447.53,Apex Supply Co.,20
+PRD-10277,Portable Floor Cleaner,Cleaning Supplies,253,136.22,192.47,Apex Supply Co.,53
+PRD-10155,cLaSsIc DeSk FaN,Electronics,426,2030.54,3422.83,Bluegate Wholesale,79
+PRD-10432,Heavy-Duty Mop Kit,Cleaning Supplies,7,455.86,644.75,Delta Peak Distributors,35
+PRD-10424,Compact Hand Sanitizer,Cleaning Supplies,297,130.85,158.8,Evergreen Sourcing,47
+PRD-10250,Deluxe Wrench Set,Hardware,365,937.82,1321.23,Falcon Ridge Imports,21
+PRD-10412,Classic Measuring Tape,Hardware,443,131.17,168.11,Delta Peak Distributors,72
+PRD-10208,Ergonomic Toolbox,Hardware,285,1755.32,2845.19,Delta Peak Distributors,30
+PRD-10308,Premium Wrench Set,Hardware,,699.54,824.85,Cedar Line Traders,93
+PRD-10382,Compact Office Chair,Furniture,452,7885.67,twelve,Delta Peak Distributors,76
+PRD-10033,Premium Wrench Set,Hardware,119,1596.93,2874.15,Evergreen Sourcing,72
+PRD-10404,Classic Gel Pen Set,Stationery,196,161.33,269.28,Evergreen Sourcing,39
+PRD-10018,Portable Drill Set,Hardware,2,2154.31,2582.94,Bluegate Wholesale,20
+PRD-10300,Compact Bookshelf,Furniture,163,4404.74,6840.04,Falcon Ridge Imports,21
+PRD-10272,PORTABLE NOTEBOOK,Stationery,51,63.8,94.76,Delta Peak Distributors,22
+PRD-10204,Heavy-Duty Microfiber Cloth,Cleaning Supplies,340,77.2,116.1,Evergreen Sourcing,64
+PRD-10209,Ergonomic Mop Kit,Cleaning Supplies,286,862.61,Rs. abc,Evergreen Sourcing,60
+PRD-10368,Heavy-Duty Drill Set,Hardware,476,3131.58,5032.17,Evergreen Sourcing,68
+PRD-10384,Premium Notebook,Stationery,420,42.06,70.02,Bluegate Wholesale,17
+PRD-10426,Compact Trash Bags,Cleaning Supplies,374,122.64,162.61,Evergreen Sourcing,42
+PRD-10171,Portable Filing Cabinet,Furniture,203,4787.48,8121.04,Apex Supply Co.,75
+PRD-10199,Eco Power Bank,electronics,397,1683.5,2269.76,Delta Peak Distributors,55
+PRD-10378,Compact Gel Pen Set,Stationery,199,109.79,152.35,Cedar Line Traders,34
+PRD-10103,Classic Trash Bags,Cleaning Supply,134,110.2,154.63,Falcon Ridge Imports,71
+PRD-10082,Deluxe Mop Kit,Cleaning Supplies,431,319.08,507.65,Apex Supply Co.,15
+PRD-10471,Portable Standing Desk,FURNITURE,462,21574.32,35573.17,Evergreen Sourcing,48
+PRD-10153,Compact Drill Set,Hardware,475,4031.34,6916.82,Bluegate Wholesale,36
+PRD-10415,Deluxe Gel Pen Set,Stationery,460,220.35,336.39,Bluegate Wholesale,73
+PRD-10407,Portable Trash Bags,Cleaning Supplies,100,210.79,371.19,Falcon Ridge Imports,10
+PRD-10341,Portable Power Bank,Electronics,29,1204.14,--,Cedar Line Traders,54
+PRD-10348,Portable Floor Cleaner,Cleaning Supplies,328,127.43,148.56,Apex Supply Co.,70
+PRD-10335,Heavy-Duty Drill Set,Hardware,47,3330.11,5978.22,Bluegate Wholesale,76
+PRD-10434,hEaVy-DuTy FiLiNg CaBiNeT,Furniture,149,7593.56,10116.39,Apex Supply Co.,14
+PRD-10134,Deluxe Power Bank  ,Electronics,462,1040.54,1501.31,Evergreen Sourcing,48
+PRD-10116,Classic Bookshelf,Furniture,375,5905.96,7924.72,Apex Supply Co.,72
+PRD-10372,Compact Trash Bags,Cleaning Supplies,106,168.04,297.29,Evergreen Sourcing,82
+PRD-10022,Portable Mop Kit,Cleaning Supplies,293,630.37,888.11,Evergreen Sourcing,69
+PRD-10140,Deluxe Office Chair,Furniture,426,3924.55,6701.61,,61
+PRD-10146,Portable Office Chair,Furniture,333,4815.0,7279.13,Cedar Line Traders,45
+PRD-10141,Eco LED Monitor,Electronics,65,11949.6,20827.51,Falcon Ridge Imports,79
+PRD-10350,Heavy-Duty LED Monitor,Electronics,124,13731.6,17816.66,Apex Supply Co.,10
+PRD-10338,   Eco Floor Cleaner   ,Cleaning Supplies,235,226.7,323.41,Delta Peak Distributors,11
+PRD-10290,Classic Desk Fan,Electronics,403,1972.48,3525.03,Falcon Ridge Imports,36
+PRD-10345,Portable Filing Cabinet,Furniture,155,6001.19,10108.83,Cedar Line Traders,82
+PRD-10474,Ergonomic USB Hub,Electronics,447,876.16,1304.72,Cedar Line Traders,74
+PRD-10098,Deluxe Filing Cabinet,Furniture,406,7783.54,13825.2,Delta Peak Distributors,92
+PRD-10095,Ergonomic Toolbox,Hardware,78,1769.88,2521.12,Delta Peak Distributors,96
+PRD-10394, Portable Webcam ,Electronics,477,2569.38,4516.01,Apex Supply Co.,31
+PRD-10262,Classic Wrench Set,Hardware,186,676.35,1202.78,Evergreen Sourcing,29
+PRD-10261,Ergonomic Wrench Set,Hardware,387,1443.37,2504.71,Falcon Ridge Imports,69
+PRD-10374,Compact Mop Kit,Cleaning Supplies,14,571.75,727.64,Cedar Line Traders,52
+PRD-10179,Eco Floor Cleaner,Cleaning Supplies,254,,297.85,Bluegate Wholesale,59
+PRD-10121,Compact Toolbox,Hardware,87,1480.92,2470.15,Delta Peak Distributors,21
+PRD-10019,Ergonomic Gel Pen Set,Stationery,405,178.41,234.72,Evergreen Sourcing,66
+PRD-10436,Premium Side Table,Furniture,4,2996.19,3645.17,   Delta Peak Distributors   ,16
+PRD-10057,Eco Microfiber Cloth,Cleaning Supplies,12,113.67,191.47,Falcon Ridge Imports,75
+PRD-10125,Classic Desk Fan,Electronics,227,1927.23,2973.44,Falcon Ridge Imports,37
+PRD-10402,Heavy-Duty Toolbox,hardware,310,1414.49,1721.84,Evergreen Sourcing,88
+PRD-10232,Compact Sticky Notes,Stationery,119,54.79,87.26,Delta Peak Distributors,29
+PRD-10130,Eco Trash Bags,Cleaning Supplies,129,100.26,115.74,Cedar Line Traders,92
+PRD-10473,Heavy-Duty Bookshelf,Furniture,1,3676.35,6406.01,,46
+PRD-10084,Portable Hand Sanitizer,Cleaning Supplies,263,138.7,172.78,Cedar Line Traders,24
+PRD-10221,Compact Microfiber Cloth,Cleaning Supplies,-10,130.75,205.87,Evergreen Sourcing,55
+PRD-10442,Ergonomic Floor Cleaner,Cleaning Supplies,323,193.31,275.57,,18
+PRD-10452,Compact Gel Pen Set,Stationery,-48,102.35,170.61,Evergreen Sourcing,83
+PRD-10257,Classic Toolbox,Hardware,236,1252.16,1633.43,Evergreen Sourcing,94
+PRD-10123,Compact Microfiber Cloth,Cleaning Supplies,16,41.55,56.31,Delta Peak Distributors,72
+PRD-10021,Heavy-Duty USB Hub,Electronics,289,543.83,927.23, Falcon Ridge Imports ,17
+PRD-10353,Ergonomic Utility Knife,Hardware,91,199.15,288.36,Evergreen Sourcing,96
+PRD-10137,Ergonomic Toolbox,Hardware,15,1768.78,2192.63,Cedar Line Traders,100
+PRD-10117,Portable Utility Knife,,110,78.45,91.26,Delta Peak Distributors,97
+PRD-10083,Compact Sticky Notes,stationery,298,50.88,80.66,Evergreen Sourcing,43
+PRD-10190,Heavy-Duty Microfiber Cloth,Cleaning Supplies,128,144.51,201.53,Cedar Line Traders,97
+PRD-10439,Deluxe Desk Organizer,Stationery,394,609.64,773.37,Falcon Ridge Imports,52
+PRD-10164,Heavy-Duty LED Monitor,Electronics,254,10823.31,16357.5,Apex Supply Co.,63
+PRD-10299,Compact Notebook,Stationery,430,92.67,110.2,Bluegate Wholesale,46
+PRD-10355,Classic Office Chair,Furniture,346,7236.73,11568.55,Apex Supply Co.,41
+PRD-10231,Eco Desk Fan,Electronics,397,930.27,1097.39,Falcon Ridge Imports,97
+PRD-10006,Ergonomic Hand Sanitizer,Cleaning Supplies,121,56.09,75.39,Bluegate Wholesale,64
+PRD-10079,Portable USB Hub,Electronics,180,889.95,1076.25,Cedar Line Traders,29
+PRD-10112,Deluxe Stapler,Stationery,302,119.52,205.15,Apex Supply Co.,66
+PRD-10319,Classic Hand Sanitizer,Cleaning Supplies,179,57.3,101.98,Cedar Line Traders,32
+PRD-10068,Ergonomic Office Chair,Furniture,416,3668.01,5631.99,Delta Peak Distributors,67
+PRD-10160,Premium Power Bank,Electronics,99,1641.14,2664.82,Delta Peak Distributors,53
+PRD-10396,Portable LED Monitor,Electronics,179,9021.92,15526.92,Apex Supply Co.,99
+PRD-10346,Ergonomic LED Monitor,Electronics,121,11385.53,17322.62,Apex Supply Co.,65
+PRD-10007,Ergonomic Desk Organizer,Stationery,74,426.13,610.57,Falcon Ridge Imports,81
+PRD-10156,Classic Filing Cabinet,Furniture,263,4774.11,8085.33,Evergreen Sourcing,76
+PRD-10165,Compact Utility Knife,Hardware,199,228.85,349.73,Bluegate Wholesale,62
+PRD-10339,Premium Drill Set,Hardware,207,3540.98,4443.47,Bluegate Wholesale,73
+PRD-10392,Ergonomic LED Monitor,Electronics,463,8253.4,9803.57,Cedar Line Traders,59
+PRD-10380,Deluxe Toolbox,HW,380,1703.87,2525.08,Cedar Line Traders,75
+PRD-10315,Portable Floor Cleaner,Cleaning Supplies,89,120.92,143.31,Bluegate Wholesale,96
+PRD-10174,Deluxe Hand Sanitizer,Cleaning Supplies,479,84.02,125.05,Cedar Line Traders,96
+PRD-10047,Premium Power Bank,Electronics,410,700.37,857.54,Apex Supply Co.,64
+PRD-10089,Heavy-Duty Filing Cabinet,Furniture,12,3067.18,4207.26,Apex Supply Co.,61
+PRD-10249,Portable Measuring Tape,Hardware,143,248.3,352.94,Evergreen Sourcing,90
+PRD-10362,Ergonomic Bookshelf,Furniture,27,5760.29,7802.7,Apex Supply Co.,38
+PRD-10172,Ergonomic Standing Desk,Furniture,95,16039.11,25014.21,Delta Peak Distributors,92
+PRD-10222,Compact Hand Sanitizer,Cleaning Supplies,92,174.54,313.18,Delta Peak Distributors,45
+PRD-10431,Deluxe Office Chair,Furnitures,37,7328.91,11703.16,Delta Peak Distributors,99
+PRD-10166,Portable Hand Sanitizer,Cleaning Supplies,489,71.4,113.6,Apex Supply Co.,78
+PRD-10244,Ergonomic Desk Fan,Electronics,70,1084.13,1763.62,Cedar Line Traders,99
+PRD-10212,Portable Utility Knife,Hardware,489,134.16,197.42,Apex Supply Co.  ,23
+PRD-10373,Ergonomic Bookshelf,Furniture,129,5915.98,8236.82,Apex Supply Co.,59
+PRD-10176,Premium Mop Kit,Cleaning Supplies,252,877.47,1181.65,Delta Peak Distributors,13
+PRD-10266,Portable Utility Knife,Hardware,488,114.29,172.75,Apex Supply Co.,27
+PRD-10010,Premium LED Monitor,Electronics,353,6761.54,8272.97,Cedar Line Traders,69
+PRD-10430,Portable Toolbox,Hardware,23,1532.82,2034.48,Apex Supply Co.,43
+PRD-10086,Heavy-Duty Floor Cleaner,Cleaning Supplies,114,233.93,301.6,Cedar Line Traders,62
+PRD-10158,Heavy-Duty Side Table,Furniture,241,3179.39,4402.16,Cedar Line Traders,33
+PRD-10093,Ergonomic Office Chair,Furniture,92,3715.59,4981.25,Falcon Ridge Imports,22
+PRD-10390,Compact Toolbox ,Hardware,311,869.26,1040.87,Bluegate Wholesale,89
+PRD-10356,Premium Gel Pen Set,Stationery,52,149.76,12.5.0,Bluegate Wholesale,21
+PRD-10401,Portable Sticky Notes,Stationery,368,76.73,136.0,Delta Peak Distributors,63
+PRD-10207,Compact Microfiber Cloth,Cleaning Supplies,159,140.0,167.86,,77
+PRD-10051,Eco Side Table,Furniture,326,2252.46,3063.06,Falcon Ridge Imports,48
+PRD-10162,Premium Wrench Set,Hardware,90,672.66,1183.17,Apex Supply Co.,93
+PRD-10063,Classic Microfiber Cloth,Cleaning Supplies,50,118.95,181.01,Evergreen Sourcing,22
+PRD-10059,Classic Measuring Tape,Hardware,63,258.44,439.73,Evergreen Sourcing,32
+PRD-10056,Ergonomic Toolbox,Hardware,-21,816.48,1288.26,Falcon Ridge Imports,42
+PRD-10387,Ergonomic LED Monitor,Electronics,279,12114.96,17745.67, Cedar Line Traders ,90
+PRD-10298,eco bookshelf,Furniture,399,6504.42,10271.83,Cedar Line Traders,26
+PRD-10271,Classic Mop Kit,Cleaning Supplies,184,456.58,594.5,Apex Supply Co.,85
+PRD-10030,Premium Notebook,Stationery,361,37.65,55.79,Delta Peak Distributors,74
+PRD-10423,Classic Desk Organizer,Stationery,471,378.66,618.08,Delta Peak Distributors,68
+PRD-10185,Portable Stapler,Stationery,172,276.01,445.99,Apex Supply Co.,61
+PRD-10369,Classic Trash Bags,Cleaning Supplies,439,178.87,225.07,Delta Peak Distributors,19
+PRD-10177,Portable Hand Sanitizer,Cleaning Supplies,283,147.9,263.45,Cedar Line Traders,56
+PRD-10310,Deluxe Bookshelf,,456,3357.54,4153.25,Apex Supply Co.,68
+PRD-10224,Portable Side Table,Furniture,261,2963.43,3849.09,Falcon Ridge Imports,77
+PRD-10318,Classic Side Table,Furniture,462,1933.81,2732.59,Apex Supply Co.,29
+PRD-10229,Compact Webcam,Electronics,213,1538.38,2044.22,Falcon Ridge Imports,37
+PRD-10038,Compact Floor Cleaner,Cleaning Supplies,208,184.49,233.84,Apex Supply Co.,90
+PRD-10291,Deluxe Hand Sanitizer,Cleaning Supplies,458,133.99,198.55,Bluegate Wholesale,11
+PRD-10040,Compact Hand Sanitizer,Cleaning Supplies,184,182.0,259.63,,22
+PRD-10448,Classic Desk Organizer,Stationery,58,368.34,608.8,Cedar Line Traders,63
+PRD-10288,Compact Mop Kit,Cleaning Supplies,262,317.39,434.27,Bluegate Wholesale,56
+PRD-10258,Portable USB Hub,Electronics,474,323.14,484.28,Delta Peak Distributors,58
+PRD-10312,Eco Notebook,Stationery,81,80.43,111.81,Apex Supply Co.,89
+PRD-10464,Deluxe Drill Set,Hardware,232,4331.15,6504.46,Delta Peak Distributors,12
+PRD-10090,Premium Side Table,Furniture,255,3200.08,5248.07,Apex Supply Co.,45
+PRD-10306,Compact Microfiber Cloth,Cleaning Supplies,370,143.03,169.59,Evergreen Sourcing,92
+PRD-10142,Classic Mop Kit,,73,380.94,554.81,Delta Peak Distributors,16
+PRD-10115,Classic Desk Fan,Electronics,421,1033.34,1307.21,Apex Supply Co.,24
+PRD-10428,Heavy-Duty Drill Set,Hardware,492,4423.75,6347.65,Delta Peak Distributors,71
+PRD-10094,Compact Microfiber Cloth,Cleaning Supplies,321,108.73,170.38,Delta Peak Distributors,77
+PRD-10230,Compact Stapler,Stationery,426,225.45,271.61,Falcon Ridge Imports,66
+PRD-10104,Deluxe USB Hub,Electronics,397,321.03,444.92,Bluegate Wholesale,65
+PRD-10128,Portable Bookshelf,Furniture,28,3979.68,5203.53,Cedar Line Traders,92
+PRD-10218,Portable Sticky Notes,Stationary,136,59.86,75.53,Bluegate Wholesale,30
+PRD-10014,Premium Measuring Tape,Hardware,169,280.44,426.94,Delta Peak Distributors,14
+PRD-10240,Compact Utility Knife,Tools & Hardware,410,164.13,272.2,Bluegate Wholesale,52
+PRD-10447,Portable Sticky Notes,Stationery,65,33.48,52.66,Bluegate Wholesale,19
+PRD-10307,Eco Drill Set,Hardware,313,1545.12,2012.44,Falcon Ridge Imports,56
+PRD-10052,Premium Gel Pen Set,Stationery,19,115.8,--,Falcon Ridge Imports,69
+PRD-10363,Heavy-Duty Bookshelf,Furniture,80,6453.33,11477.2,Delta Peak Distributors,84
+PRD-10247,eRgOnOmIc StIcKy NoTeS,Stationery,334,38.61,47.65,Delta Peak Distributors,52
+PRD-10034,Classic Desk Organizer,Stationery,57,485.1,638.47,Delta Peak Distributors,25
+PRD-10460,Deluxe Standing Desk,Furniture,338,21466.65,37130.44,Cedar Line Traders,99
+PRD-10400,Portable Webcam,Electronics,487,2011.64,3096.11,Cedar Line Traders,45
+PRD-10032,Premium Stapler,Stationery,365,240.78,294.89,Bluegate Wholesale,24
+PRD-10454,Portable Power Bank,Electronics,350,1608.27,2375.86,Apex Supply Co.,68
+PRD-10284,Deluxe Standing Desk,Furniture,488,21976.78,26290.58,Apex Supply Co.,78
+PRD-10324,Portable Drill Set,Hardware,446,3670.83,6368.94,Delta Peak Distributors,56
+PRD-10406,Compact Measuring Tape,Hardware,450,212.66,363.19,Apex Supply Co.,79
+PRD-10143,Portable Microfiber Cloth,Cleaning Supplies,4,149.88,229.63,Cedar Line Traders,
+PRD-10198,Ergonomic Desk Fan,Electronics,500,2093.65,-3189.31,Cedar Line Traders,30
+PRD-10421,Classic Desk Organizer,Stationery,289,523.41,847.0,Evergreen Sourcing,44
+PRD-10027,Eco Drill Set,Hardware,64,2274.02,3174.61,Cedar Line Traders,89
+PRD-10419,Classic Desk Fan,Electronics,473,2060.64,3529.52,Evergreen Sourcing,67
+PRD-10313,Premium Mop Kit,Cleaning Supplies,432,615.85,907.87,Evergreen Sourcing,76
+PRD-10062,Compact Toolbox,Hardware,84,1517.98,2150.28,Apex Supply Co.,99
+PRD-10375,Portable Gel Pen Set,Stationery,403,227.56,270.93,Evergreen Sourcing,19
+PRD-10101,Portable Measuring Tape,Hardware,253,149.55,206.71,Delta Peak Distributors,84
+PRD-10371,pOrTaBlE uSb HuB,Electronics,453,640.8,786.78,Apex Supply Co.,95
+PRD-10180,Eco Trash Bags,Cleaning Supplies,55,205.75,319.01,Cedar Line Traders,10
+PRD-10215,Eco Office Chair,Furniture,14,4213.02,5669.33, Evergreen Sourcing ,65
+PRD-10414,Classic Drill Set,Hardware,171,1797.55,2624.67,Falcon Ridge Imports,39
+PRD-10114,Premium Floor Cleaner,Cleaning Supplies,54,135.33,218.26,Falcon Ridge Imports,34
+PRD-10358,Heavy-Duty Toolbox,Hardware,38,1557.35,2045.08,FALCON RIDGE IMPORTS,44
+PRD-10148,Compact Mop Kit,Cleaning Supplies,237,415.32,-638.2,Cedar Line Traders,28
+PRD-10107,Eco Stapler,Stationery,244,106.17,171.38,Delta Peak Distributors,13
+PRD-10330,Classic LED Monitor,Electronics,399,12303.45,18128.24,Bluegate Wholesale,49
+PRD-10438,Classic Power Bank,Electronics,452,1164.7,1694.18,Apex Supply Co.,56
+PRD-10476,Compact Gel Pen Set,Stationery,416,156.9,228.0,Delta Peak Distributors,38
+PRD-10270,Heavy-Duty Drill Set,Hardware,159,4233.08,5558.29,Cedar Line Traders,86
+PRD-10131,Classic Power Bank,Electronics,40,,1290.39,Falcon Ridge Imports,18
+PRD-10085,Portable Side Table,Furniture,336,2780.04,3806.56,Cedar Line Traders,89
+PRD-10237,,Electronics,250,1400.81,2042.94,Bluegate Wholesale,41
+PRD-10275,Premium Stapler,Stationery,225,250.17,364.99,Apex Supply Co.,69
+PRD-10453,Heavy-Duty Trash Bags,Cleaning Supplies,351,128.16,180.78,Evergreen Sourcing,16
+PRD-10178,Eco Power Bank,Electronics,159,1193.68,1436.87,Delta Peak Distributors,22

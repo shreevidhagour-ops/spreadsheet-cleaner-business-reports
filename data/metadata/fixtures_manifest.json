@@ -1,0 +1,261 @@
+{
+  "generator_version": "1.0.0",
+  "seed": 2024,
+  "fixtures": [
+    {
+      "file": "empty.csv",
+      "description": "Zero-byte file.",
+      "expected_handling": "Reject the upload with a clear 'file is empty' message.",
+      "size_bytes": 0,
+      "row_count": null,
+      "columns": [],
+      "loads_with_pandas": false,
+      "pandas_error": "EmptyDataError"
+    },
+    {
+      "file": "header_only.csv",
+      "description": "Retail header row with no data rows.",
+      "expected_handling": "Accept the schema but report that there are no records to clean.",
+      "size_bytes": 102,
+      "loads_with_pandas": true,
+      "row_count": 0,
+      "columns": [
+        "Order_ID",
+        "Order_Date",
+        "Customer_ID",
+        "Product",
+        "Category",
+        "Quantity",
+        "Unit_Price",
+        "Total_Amount",
+        "Payment_Method",
+        "City"
+      ],
+      "missing_required_columns": [],
+      "entirely_null_columns": [],
+      "duplicate_row_count": 0,
+      "missing_values_per_column": {
+        "Order_ID": 0,
+        "Order_Date": 0,
+        "Customer_ID": 0,
+        "Product": 0,
+        "Category": 0,
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0,
+        "Payment_Method": 0,
+        "City": 0
+      },
+      "invalid_order_date_count": 0,
+      "non_numeric_counts": {
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0
+      }
+    },
+    {
+      "file": "all_null_columns.csv",
+      "description": "12 retail rows where Customer_ID, Payment_Method, City are entirely empty.",
+      "expected_handling": "Flag the fully empty columns; offer to drop them or fill them.",
+      "size_bytes": 905,
+      "loads_with_pandas": true,
+      "row_count": 12,
+      "columns": [
+        "Order_ID",
+        "Order_Date",
+        "Customer_ID",
+        "Product",
+        "Category",
+        "Quantity",
+        "Unit_Price",
+        "Total_Amount",
+        "Payment_Method",
+        "City"
+      ],
+      "missing_required_columns": [],
+      "entirely_null_columns": [
+        "Customer_ID",
+        "Payment_Method",
+        "City"
+      ],
+      "duplicate_row_count": 0,
+      "missing_values_per_column": {
+        "Order_ID": 0,
+        "Order_Date": 0,
+        "Customer_ID": 12,
+        "Product": 0,
+        "Category": 0,
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0,
+        "Payment_Method": 12,
+        "City": 12
+      },
+      "invalid_order_date_count": 0,
+      "non_numeric_counts": {
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0
+      }
+    },
+    {
+      "file": "only_duplicates.csv",
+      "description": "One retail row repeated 25 times.",
+      "expected_handling": "Duplicate removal should leave exactly one row.",
+      "size_bytes": 2402,
+      "loads_with_pandas": true,
+      "row_count": 25,
+      "columns": [
+        "Order_ID",
+        "Order_Date",
+        "Customer_ID",
+        "Product",
+        "Category",
+        "Quantity",
+        "Unit_Price",
+        "Total_Amount",
+        "Payment_Method",
+        "City"
+      ],
+      "missing_required_columns": [],
+      "entirely_null_columns": [],
+      "duplicate_row_count": 24,
+      "missing_values_per_column": {
+        "Order_ID": 0,
+        "Order_Date": 0,
+        "Customer_ID": 0,
+        "Product": 0,
+        "Category": 0,
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0,
+        "Payment_Method": 0,
+        "City": 0
+      },
+      "invalid_order_date_count": 0,
+      "non_numeric_counts": {
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0
+      }
+    },
+    {
+      "file": "invalid_dates.csv",
+      "description": "20 retail rows; Order_Date mixes valid ISO dates, impossible dates, non-ISO formats, text and blanks.",
+      "expected_handling": "Flag every non YYYY-MM-DD value; never guess day/month order.",
+      "size_bytes": 1883,
+      "loads_with_pandas": true,
+      "row_count": 20,
+      "columns": [
+        "Order_ID",
+        "Order_Date",
+        "Customer_ID",
+        "Product",
+        "Category",
+        "Quantity",
+        "Unit_Price",
+        "Total_Amount",
+        "Payment_Method",
+        "City"
+      ],
+      "missing_required_columns": [],
+      "entirely_null_columns": [],
+      "duplicate_row_count": 0,
+      "missing_values_per_column": {
+        "Order_ID": 0,
+        "Order_Date": 2,
+        "Customer_ID": 0,
+        "Product": 0,
+        "Category": 0,
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0,
+        "Payment_Method": 0,
+        "City": 0
+      },
+      "invalid_order_date_count": 13,
+      "non_numeric_counts": {
+        "Quantity": 0,
+        "Unit_Price": 0,
+        "Total_Amount": 0
+      }
+    },
+    {
+      "file": "invalid_numeric.csv",
+      "description": "20 retail rows; Quantity, Unit_Price and Total_Amount contain text, currency symbols, thousand separators and blanks.",
+      "expected_handling": "Report non-numeric cells per column instead of crashing.",
+      "size_bytes": 1829,
+      "loads_with_pandas": true,
+      "row_count": 20,
+      "columns": [
+        "Order_ID",
+        "Order_Date",
+        "Customer_ID",
+        "Product",
+        "Category",
+        "Quantity",
+        "Unit_Price",
+        "Total_Amount",
+        "Payment_Method",
+        "City"
+      ],
+      "missing_required_columns": [],
+      "entirely_null_columns": [],
+      "duplicate_row_count": 0,
+      "missing_values_per_column": {
+        "Order_ID": 0,
+        "Order_Date": 0,
+        "Customer_ID": 0,
+        "Product": 0,
+        "Category": 0,
+        "Quantity": 1,
+        "Unit_Price": 1,
+        "Total_Amount": 1,
+        "Payment_Method": 0,
+        "City": 0
+      },
+      "invalid_order_date_count": 0,
+      "non_numeric_counts": {
+        "Quantity": 5,
+        "Unit_Price": 7,
+        "Total_Amount": 5
+      }
+    },
+    {
+      "file": "missing_required_columns.csv",
+      "description": "20 retail rows without the Order_Date, Quantity, Total_Amount columns.",
+      "expected_handling": "Reject or warn, naming the missing required columns.",
+      "size_bytes": 1482,
+      "loads_with_pandas": true,
+      "row_count": 20,
+      "columns": [
+        "Order_ID",
+        "Customer_ID",
+        "Product",
+        "Category",
+        "Unit_Price",
+        "Payment_Method",
+        "City"
+      ],
+      "missing_required_columns": [
+        "Order_Date",
+        "Quantity",
+        "Total_Amount"
+      ],
+      "entirely_null_columns": [],
+      "duplicate_row_count": 0,
+      "missing_values_per_column": {
+        "Order_ID": 0,
+        "Customer_ID": 0,
+        "Product": 0,
+        "Category": 0,
+        "Unit_Price": 0,
+        "Payment_Method": 0,
+        "City": 0
+      },
+      "non_numeric_counts": {
+        "Unit_Price": 0
+      }
+    }
+  ]
+}
