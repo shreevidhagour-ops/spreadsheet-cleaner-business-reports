@@ -58,8 +58,11 @@ It guides the user through six steps:
 | 5 | Explore insights | Business insights |
 | 6 | Download report | Reports & downloads |
 
-Everything runs locally. Files are read into memory for the browser session only; nothing is
-saved to disk or sent to an external service, and the original upload is never modified.
+Uploaded files are processed in the app server's memory for the current session; SmartSheet
+never saves them to disk and the original upload is never modified. Run locally, that server
+is your own computer. On a hosted copy, such as one on Streamlit Community Cloud, files are
+uploaded to and processed on that platform's servers: see
+[Privacy and security](#privacy-and-security).
 
 ## The problem
 
@@ -131,16 +134,16 @@ The full-page screenshots of every page, including a narrow-window capture, are 
 | pandas | 3.1.2 | Tabular processing (string dtype keeps raw text intact) |
 | NumPy | 2.5.5 | Vectorised masks for validation and scoring |
 | OpenPyXL | 3.1.5 | Reading `.xlsx` and writing formatted workbooks |
-| Plotly | 7.2.0 | Interactive charts |
+| Plotly | 7.2.0 and 7.3.0 | Interactive charts (`plotly>=7.2`; a fresh install currently gets 7.3.0, and the full test suite passed with both) |
 | pytest / pytest-cov | 9.2.0 / 7.1.0 | Tests and coverage; Streamlit AppTest for UI tests |
 
-No paid APIs, AI services, web fonts or external assets are used. The app works offline.
+No paid APIs, AI services, web fonts or external assets are used. A local copy works offline.
 
 ## Architecture
 
 ```mermaid
 flowchart TD
-    B["Browser (localhost:8501)"] --> P["Presentation: app.py + views/ (six pages)"]
+    B["Browser (local or hosted)"] --> P["Presentation: app.py + views/ (six pages)"]
     P --> C["Application layer: components/<br/>services · state · ui · charts · theme<br/>insights · product · brand"]
     C --> E["Core engine: src/<br/>data_loader · validators · data_cleaner<br/>data_analyzer · report_generator · schema · presets"]
     E --> L["pandas · NumPy · OpenPyXL"]
@@ -194,8 +197,16 @@ On macOS or Linux, use `python3 -m venv .venv`, `source .venv/bin/activate` and 
 .venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-The app opens at <http://localhost:8501> and listens on this computer only
-(`server.address = "localhost"` in `.streamlit/config.toml`). On the home page, click
+The app opens at <http://localhost:8501>. `.streamlit/config.toml` does not set
+`server.address`, so that hosting platforms can reach the app; as a result, a local copy may
+also be reachable from other devices on your network. To keep it on this computer only, start
+it like this instead:
+
+```powershell
+.venv\Scripts\python.exe -m streamlit run app.py --server.address localhost
+```
+
+On the home page, click
 **Try a demo dataset**, or **Upload a spreadsheet**, and follow the six steps. Press `Ctrl+C`
 in the terminal to stop the server.
 
@@ -335,7 +346,7 @@ SmartSheet/
 ├── docs/images/              screenshots used in this README
 ├── reports/                  documentation PDFs and full-page screenshots
 ├── assets/                   logo.svg, icon.svg
-├── .streamlit/config.toml    theme, 50 MB upload limit, localhost only, no telemetry
+├── .streamlit/config.toml    theme, 50 MB upload limit, usage statistics off (local runs)
 ├── requirements.txt          runtime dependencies
 ├── requirements-dev.txt      adds pytest-cov
 └── pytest.ini
@@ -365,8 +376,10 @@ its older multipage mode, which skips `app.py` when a page is opened by direct l
 - **Sample report.** It is built the first time the home page opens after the server starts
   (about 3 seconds).
 - **Enquiry section.** Until contact variables are set, it shows a setup note to every visitor.
-- **Local, single-user.** There are no accounts or access control. The app listens on
-  localhost and has not been deployed or tested as a hosted service.
+- **No accounts or access control.** Anyone who can open the app can use it. The project is
+  configured for Streamlit Community Cloud, where a public app is open to anyone with the
+  link, runs with limited memory (large uploads may fail) and sleeps after 12 hours without
+  visitors.
 - **Testing scope.** The layout was checked in Microsoft Edge at 1440 and 820 px widths. Phone
   screens and other browsers were not tested.
 
@@ -374,7 +387,7 @@ its older multipage mode, which skips `app.py` when a page is opened by direct l
 
 These are proposals. **None of them is implemented yet.**
 
-- Hosted deployment with HTTPS, plus user accounts and persistent storage.
+- User accounts, access control and optional persistent storage for hosted use.
 - More formats: `.xls`, `.xlsm` (without running macros), `.ods`, JSON, Parquet; PDF report output.
 - Larger files via chunked or Arrow-backed processing and background jobs.
 - More cleaning rules: fuzzy matching of misspelt labels, outlier detection, email and phone validation.
@@ -390,9 +403,40 @@ These are proposals. **None of them is implemented yet.**
 
 ## Privacy and security
 
-- Uploaded files are processed in memory for the browser session and never written to disk.
-- No data is sent to external services; Streamlit usage statistics are disabled.
-- The server binds to `localhost` and hides stack traces from the browser.
+> **Public demo:** if you use a public hosted copy of SmartSheet, upload only sample or
+> non-confidential data. Do not upload personal, financial or otherwise sensitive spreadsheets.
+
+**What SmartSheet itself does, wherever it runs**
+
+- Uploaded files are held in the server's memory for your session. SmartSheet does not write
+  them to disk, keeps them only as part of the session's state, and does not send them to any
+  other service. Downloads are built in memory when you request them.
+- This is a description of the application's behaviour, not a guarantee of privacy or
+  confidentiality. While a session is active, the file exists in the server's memory, and the
+  operator of that server (you, locally; the hosting provider, when hosted) controls the
+  machine it runs on.
+
+**Running locally**
+
+- Files travel only from your browser to the Streamlit server on your own computer.
+- Streamlit usage statistics are switched off in `.streamlit/config.toml`, and only the error
+  type and message are shown in the browser, not stack traces.
+- Start the app with `--server.address localhost` (see
+  [Running the application](#running-the-application)) to stop other devices on your network
+  from opening it.
+
+**Hosted on Streamlit Community Cloud**
+
+- Uploaded files are sent over the internet to Streamlit Community Cloud and processed on its
+  servers. Its own terms and privacy policy apply to that processing.
+- The platform overrides some settings: it collects Streamlit usage statistics
+  (`gatherUsageStats`), hides error details from the browser (`showErrorDetails`) and sets
+  `runOnSave`. These are platform settings, not changes to SmartSheet.
+- A public app can be opened by anyone with its link, and there are no user accounts.
+- No secrets, API keys or passwords are required to run the app.
+
+**For contributors**
+
 - Never commit real or confidential spreadsheets. `.gitignore` excludes `.env` files,
   `.streamlit/secrets.toml`, and spreadsheets in the project root or in `private/`,
   `uploads/`, `outputs/` or `exports/`.

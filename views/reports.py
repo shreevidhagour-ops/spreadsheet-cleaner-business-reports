@@ -12,8 +12,9 @@ from src.report_generator import ReportError
 XLSX_MIME = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 
 ui.page_header("Reports and downloads", "Download a formatted Excel report to share, or just "
-               "the data. Files are generated in memory when you ask for them and are not stored "
-               "anywhere.", eyebrow="Step 6 of 6", step="report")
+               "the data. Files are built in the app server's memory when you ask for them and are "
+               "never written to disk. On the online demo, that server is Streamlit Community "
+               "Cloud.", eyebrow="Step 6 of 6", step="report")
 ds = ui.require_dataset("export it")
 ui.dataset_banner(ds)
 

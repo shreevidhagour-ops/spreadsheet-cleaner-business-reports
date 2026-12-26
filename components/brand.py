@@ -51,8 +51,9 @@ BENEFITS = (
      "views appear automatically for retail, student and inventory spreadsheets."),
     ("Share a professional deliverable", "A formatted Excel workbook with the cleaned data, a "
      "quality summary and the business analysis, ready to send."),
-    ("Private by design", "Files are processed in memory for your session only. Nothing is "
-     "saved to disk or sent to another service."),
+    ("Processed in memory", "Files are held in the app server's memory for your session and "
+     "SmartSheet never saves them to disk. On the online demo that server is Streamlit "
+     "Community Cloud."),
     ("Safe with spreadsheets", "Formulas and macros in uploaded files are never run, and "
      "exported text cannot turn into a formula."),
 )

@@ -41,8 +41,9 @@ def landing() -> None:
             if st.button("Try a demo dataset", icon=":material/play_circle:"):
                 _try_demo()
         st.markdown(
-            '<p class="ss-hero-small">CSV or Excel (.xlsx), up to 50 MB · processed in memory, '
-            'never stored · no account needed</p>'
+            '<p class="ss-hero-small">CSV or Excel (.xlsx), up to 50 MB · processed in server '
+            'memory, never written to disk · online demo runs on Streamlit Community Cloud · '
+            'no account needed</p>'
             '<div class="ss-audience">'
             + "".join(f"<span>{ui.esc(a)}</span>" for a in brand.AUDIENCES) + "</div>",
             unsafe_allow_html=True)

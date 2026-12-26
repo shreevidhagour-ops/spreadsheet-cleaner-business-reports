@@ -288,8 +288,9 @@ def sidebar_status() -> None:
                 f'{esc(cleaned)}</span>'
                 f'<div class="ss-sidebar-progress"><div style="width:{100 * len(done) / total:.0f}%">'
                 f'</div></div><span>{esc(progress)}</span></div>', unsafe_allow_html=True)
-        st.caption("Your data stays in this browser session's memory and is never saved "
-                   "or sent anywhere.")
+        st.caption("Your data is held in the app server's memory for this session only; "
+                   "SmartSheet does not save it to disk. On the online demo, that server "
+                   "is Streamlit Community Cloud.")
 
 
 @contextmanager

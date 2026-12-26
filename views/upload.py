@@ -10,7 +10,9 @@ from src.data_loader import DataLoadError
 from src.presets import available_presets
 
 ui.page_header("Upload your spreadsheet", "Add a CSV or Excel file, or try a synthetic demo "
-               "dataset. Files are read in memory for this session only and are never stored.",
+               "dataset. Files are read into the app server's memory for this session and are "
+               "never written to disk. On the online demo, that server is Streamlit Community "
+               "Cloud.",
                eyebrow="Step 1 of 6", step="upload")
 
 current = state.get_dataset()
